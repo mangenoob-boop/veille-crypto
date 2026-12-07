@@ -1,0 +1,47 @@
+{
+  "ntfy_serveur": "https://ntfy.sh",
+  "ntfy_topic": "",
+  "bip_pc": false,
+  "intervalle_minutes": 15,
+  "heure_resume": 8,
+  "note_min_alerte": 7,
+  "note_alerte_urgente": 9,
+  "signaler_arnaques": false,
+  "filtres_tokens": {
+    "chaines": [
+      "solana",
+      "ethereum",
+      "base",
+      "bsc",
+      "arbitrum"
+    ],
+    "liquidite_min_usd": 20000,
+    "age_max_heures": 24
+  },
+  "flux_actus": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://bitcoinmagazine.com/feed"
+  ],
+  "mes_cryptos": [
+    "bitcoin",
+    "ethereum",
+    "solana"
+  ],
+  "seuil_alerte_1h_pct": 6,
+  "seuil_alerte_24h_pct": 12,
+  "portefeuille_fictif": {
+    "actif": true,
+    "capital_depart": 100,
+    "mise_eur": 10,
+    "note_min": 8,
+    "duree_heures": 72,
+    "stop_perte_pct": 100,
+    "prise_benefice_pct": 1000000
+  },
+  "mode_competitif": true,
+  "traduction_auto": true,
+  "email_traduction": "",
+  "pages_geckoterminal": 2
+}

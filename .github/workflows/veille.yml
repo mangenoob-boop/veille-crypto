@@ -1,0 +1,36 @@
+name: Veille crypto
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"     # toutes les 15 minutes (GitHub peut avoir quelques minutes de retard)
+  workflow_dispatch: {}         # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-crypto
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tour de veille
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TZ: Europe/Paris
+        run: python veille_crypto.py --once
+      - name: Sauvegarder la mémoire de l'agent
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add -A etat_vu.json suivi_signaux.json portefeuille_fictif.json journal_*.csv journal_veille.txt 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "veille $(date +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash || true
+          git push || true

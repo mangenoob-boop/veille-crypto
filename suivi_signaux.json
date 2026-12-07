@@ -1,0 +1,46 @@
+{
+ "base:0x5A637E30cfB0E80304fda40a95A819df4879ccCC": {
+  "nom": "STOIC (base)",
+  "chain": "base",
+  "addr": "0x5A637E30cfB0E80304fda40a95A819df4879ccCC",
+  "note": 7,
+  "url": "https://dexscreener.com/base/0x24330d7ba6fa1717ebbbdd5ba91e0aac3a03159972811dfdb2a088d3146c8401",
+  "t0": 1796677564.1473022,
+  "prix0": 4.826e-05,
+  "liq0": 23942.66,
+  "faits": []
+ },
+ "solana:BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw": {
+  "nom": "MIAOMIAO (solana)",
+  "chain": "solana",
+  "addr": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/6vrmdea2hgi8jn6fcfn8k4mnc6eoynmcjmsbse9nsgcx",
+  "t0": 1796677564.766549,
+  "prix0": 0.0001383,
+  "liq0": 25412.6,
+  "faits": []
+ },
+ "solana:DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump": {
+  "nom": "WORTH (solana)",
+  "chain": "solana",
+  "addr": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/6k978baanimbe6txidhzwpcso2ibmjmoaqmmmmbffcil",
+  "t0": 1796677565.1238716,
+  "prix0": 0.0001985,
+  "liq0": 28454.78,
+  "faits": []
+ },
+ "solana:7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech": {
+  "nom": "TECH (solana)",
+  "chain": "solana",
+  "addr": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/efsvdjs2prngc3scwzz7qfxzghb6ecwat4bw8rik7kue",
+  "t0": 1796677565.5091352,
+  "prix0": 8.853e-05,
+  "liq0": 21165.38,
+  "faits": []
+ }
+}

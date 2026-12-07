@@ -1,0 +1,133 @@
+2026-12-07 22:06:04  [SANS ENVOI] 🆕 STOIC (base) — note 7/10 | liquidité 23 943 $ · volume 24 h 101 352 $ · âge 3.4 h · 1 h : -28 %  achats 43 / ventes 57 · site + réseaux · 5 min : +8 % · sécurité : 200 détenteurs
+2026-12-07 22:06:05  [SANS ENVOI] 🆕 WORTH (solana) — note 8/10 | liquidité 28 455 $ · volume 24 h 247 674 $ · âge 1.4 h · 1 h : +47 %  achats 6188 / ventes 1427 · site + réseaux · 5 min : -7 % · sécurité : contrôles OK
+2026-12-07 22:06:05  [SANS ENVOI] 🆕 TECH (solana) — note 8/10 | liquidité 21 165 $ · volume 24 h 232 024 $ · âge 1.6 h · 1 h : +6 %  achats 189 / ventes 139 · site + réseaux · 5 min : +4 % · sécurité : non vérifié
+2026-12-07 22:06:07  [SANS ENVOI] ⭐ Bitcoin — actu crypto | BlackRock et Fidelity soutiennent un plan visant à protéger le Bitcoin des attaques quantiques
+(BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks)
+2026-12-07 22:06:08  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Le Bitcoin oscille en dessous de 50 000 $ alors que l’action Tesla chute après l’échec des négociations de fusion avec SpaceX
+(Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse)
+2026-12-07 22:06:09  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Strategy achète 500 bitcoins malgré 24 milliards de dollars de pertes non réalisées
+(Strategy buys 500 Bitcoin despite $24B in unrealized losses)
+2026-12-07 22:06:10  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Les risques de sécurité liés à l’IA pour le bitcoin sont plus difficiles à prévoir que les menaces quantiques
+(Bitcoin’s AI security risks are harder to predict than quantum threats)
+2026-12-07 22:06:11  [SANS ENVOI] ⭐ Bitcoin — actu crypto | L’offre de Bitcoins exposés au risque quantique diminue de 3,7 % alors qu’un ancien mineur déplace 714 millions de dollars
+(Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M)
+2026-12-07 22:06:13  [SANS ENVOI] ⭐ BTC — actu crypto | Le cours du BTC rebondit de 19 % par rapport à son plus bas de 40 800 $ : trois choses à savoir sur le Bitcoin cette semaine
+(BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week)
+2026-12-07 22:06:14  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Les actifs des ETF Bitcoin chutent de 21 % en une semaine en raison des craintes liées à l’informatique quantique et à l’IA
+(Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare)
+2026-12-07 22:06:15  [SANS ENVOI] ⭐ Ethereum — actu crypto | BN254 expliqué : ce que l’avertissement d’Ethereum signifie pour la crypto
+(BN254 explained: What Ethereum’s warning means for crypto)
+2026-12-07 22:06:16  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Trump Media transfère 25 millions de dollars pour couvrir l’appel de marge sur un prêt adossé au Bitcoin : article
+(Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report)
+2026-12-07 22:06:17  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Pourquoi Metaplanet pourrait vendre du Bitcoin pour racheter ses actions
+(Why Metaplanet might sell Bitcoin to buy back its stock)
+2026-12-07 22:06:19  [SANS ENVOI] ⭐ Solana — actu crypto | « Les memecoins devaient marcher » pour que les RWA tokenisés puissent courir : dirigeant de Solana
+(‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec)
+2026-12-07 22:06:20  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Les afflux sur les plateformes d’échange de Bitcoins atteignent leur niveau le plus élevé depuis l’effondrement de FTX
+(Bitcoin exchange inflows reach highest level since FTX collapse)
+2026-12-07 22:06:21  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Binance transfère 15 milliards de dollars en bitcoins vers de nouveaux portefeuilles en raison des craintes liées à l’IA et à la sécurité quantique
+(Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears)
+2026-12-07 22:06:22  [SANS ENVOI] ⭐ Bitcoin · 🚨 Sécurité — actu crypto | Nestlé enquête sur une violation alors que des pirates exigent 80 millions de dollars en Bitcoins ou en Monero
+(Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero)
+2026-12-07 22:06:23  [SANS ENVOI] ⭐ Bitcoin — actu crypto | L’action Tesla s’effondre à la suite de la fin des négociations de fusion avec SpaceX : qu’adviendra-t-il de leurs 1,4 milliard de dollars en Bitcoin ?
+(Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?)
+2026-12-07 22:06:24  [SANS ENVOI] ⭐ Bitcoin — actu crypto | BlackRock, Coinbase et Galaxy apportent leur soutien au plan de défense quantique du bitcoin
+(BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan)
+2026-12-07 22:06:26  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Le Bitcoin rebondit alors que la peur sur le marché des cryptomonnaies atteint un niveau record : le pire est-il passé ?
+(Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?)
+2026-12-07 22:06:27  [SANS ENVOI] ⭐ Ethereum — actu crypto | « Tirez, visez, c’est parti » : Tom Lee profite de la baisse d’Ethereum lors du crash quantique
+('Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash)
+2026-12-07 22:06:28  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Strategy achète 24 millions de dollars de Bitcoins et affirme que « la peur est plus forte que la menace »
+(Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat')
+2026-12-07 22:06:29  [SANS ENVOI] ⭐ Bitcoin — actu crypto | La société britannique Smarter Web vend plus d’un quart de ses Bitcoins pour rembourser un prêt à Coinbase
+(UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan)
+2026-12-07 22:06:30  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Ce projet soutenu par a16z affirme qu’il peut protéger le bitcoin contre les attaques quantiques dès aujourd’hui, à l’aide d’un ordinateur portable
+(This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop)
+2026-12-07 22:06:32  [SANS ENVOI] ⭐ Ethereum — actu crypto | Les utilisateurs de Tornado Cash invités à retirer « calmement » leurs fonds après le signalement d’une faille BN254 par la Fondation Ethereum
+(Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw)
+2026-12-07 22:06:33  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Du Bitcoin au Zcash : comment les projets de cryptomonnaies évoluent pour devenir résistants à la cryptographie quantique
+(From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe)
+2026-12-07 22:06:34  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Trump Media pourrait être laminé alors que le Bitcoin dépasse les niveaux estimés de liquidation des prêts
+(Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels)
+2026-12-07 22:06:35  [SANS ENVOI] ⭐ Bitcoin — actu crypto | ARK de Cathie Wood achète pour 37 millions de dollars d’actions liées aux cryptomonnaies et d’ETF Bitcoin alors que le marché s’effondre
+(Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes)
+2026-12-07 22:06:36  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Le Bitcoin chute en dessous de 50 000 $ alors que la peur des cryptomonnaies atteint un niveau historiquement bas : quelle est la prochaine étape ?
+(Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?)
+2026-12-07 22:06:38  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Elon Musk affirme que le Bitcoin ne fait face à « aucun risque immédiat » lié à l’IA, alors que les craintes concernant la sécurité des cryptomonnaies augmentent
+(Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount)
+2026-12-07 22:06:39  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Mark Cuban devient pessimiste à l’égard du Bitcoin, mais conserve des millions « au cas où »
+(Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case')
+2026-12-07 22:06:40  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Google va bloquer certains certificats de cryptographie à courbe elliptique : ce que cela signifie pour le Bitcoin
+(Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin)
+2026-12-07 22:06:41  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Standard Chartered réduit de moitié ses prévisions à long terme concernant le Bitcoin en raison de l’IA et des risques quantiques
+(Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks)
+2026-12-07 22:06:42  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Morning Minute : les développeurs de Bitcoin Core promettent des propositions quantiques d’ici la fin du mois de janvier
+(Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January)
+2026-12-07 22:06:43  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Metaplanet pourrait vendre 15 % de ses Bitcoins et abandonner son objectif de 100 000 BTC
+(Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target)
+2026-12-07 22:06:44  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Le Zcash grimpe alors que le Bitcoin s’effondre, avec une mise à niveau quantique sécurisée prévue dans quelques semaines
+(Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks)
+2026-12-07 22:06:46  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Elon Musk déclare que le bitcoin est « sûr pour l’instant » : qu’est-ce que cela signifie exactement ?
+(Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?)
+2026-12-07 22:06:47  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Des Bitcoins de l’ère Satoshi s’agitent : les plus anciens Bitcoins dormants de tous les temps bougent alors que le marché panique
+(Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics)
+2026-12-07 22:06:48  [SANS ENVOI] ⭐ Bitcoin — actu crypto | La société de trésorerie en bitcoins Empery Digital vend ses BTC restants pour donner la priorité aux investissements dans l’IA
+(Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments)
+2026-12-07 22:06:49  [SANS ENVOI] ⭐ Solana — actu crypto | DeFi Development prolonge sa série d’achats de Solana à 13 semaines, tandis que les actions DFDV chutent
+(DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall)
+2026-12-07 22:06:50  [SANS ENVOI] ⭐ BTC — actu crypto | Strive acquiert 758 BTC supplémentaires pour 35 millions de dollars et devient la plus grande société cotée en bourse détenant du bitcoin après Strategy
+(Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy)
+2026-12-07 22:06:51  [SANS ENVOI] ⭐ Bitcoin — actu crypto | BlackRock, Coinbase et Strategy soutiennent l’initiative de sécurité quantique des développeurs de Bitcoin
+(BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push)
+2026-12-07 22:06:53  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Elon Musk affirme que le Bitcoin a « beaucoup de temps » pour faire face aux menaces cryptographiques alors que les discussions sur la fusion Tesla-SpaceX se terminent
+(Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end)
+2026-12-07 22:06:54  [SANS ENVOI] ⭐ ETH — actu crypto | Tom Lee qualifie le mouvement de vente de cryptomonnaies lié aux craintes concernant l’IA et l’informatique quantique de réaction « tire, prépare-toi, vise », alors que Bitmine ajoute 8 623 ETH
+(Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH)
+2026-12-07 22:06:56  [SANS ENVOI] ⭐ BTC — actu crypto | La stratégie de Michael Saylor l’amène à acheter 500 BTC supplémentaires malgré 24 milliards de dollars de pertes non réalisées sur le bitcoin dans un contexte de craintes liées à l’IA
+(Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears)
+2026-12-07 22:06:57  [SANS ENVOI] ⭐ BTC — actu crypto | Smarter Web vend 805 BTC, réduisant sa trésorerie en bitcoins de 28 % pour apurer sa dette envers Coinbase
+(Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt)
+2026-12-07 22:06:58  [SANS ENVOI] ⭐ bitcoin — actu crypto | Les ETF bitcoin au comptant ont perdu 1,8 milliard de dollars, soit la deuxième plus importante sortie hebdomadaire jamais enregistrée
+(Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record)
+2026-12-07 22:06:59  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Saylor affirme que le Bitcoin reste protégé contre les menaces quantiques, et fait allusion à une stratégie d’achat de BTC
+(Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase)
+2026-12-07 22:07:00  [SANS ENVOI] ⭐ Ethereum — actu crypto | Vitalik Buterin affirme que la cryptographie qui sous-tend les validateurs d’Ethereum « n’est plus suffisamment sûre »
+(Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’)
+2026-12-07 22:07:02  [SANS ENVOI] ⭐ Ethereum — actu crypto | La Fondation Ethereum affirme que la cryptographie largement utilisée est faible et exhorte les utilisateurs de Tornado Cash à retirer leurs fonds
+(Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds)
+2026-12-07 22:07:03  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Binance transfère 15 milliards de dollars en Bitcoins vers des adresses résistantes à la cryptographie quantique, tandis que CZ déclare qu’il continue d’acheter
+(Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying)
+2026-12-07 22:07:04  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Tesla (TSLA) annule la fusion avec SpaceX (SPCX) alors que Musk passe le week-end à défendre le bitcoin
+(Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin)
+2026-12-07 22:07:06  [SANS ENVOI] ⭐ Bitcoin — actu crypto | BlackRock, Coinbase et Strategy Back Developer plaident en faveur des signatures Bitcoin post-quantiques
+(BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures)
+2026-12-07 22:07:07  [SANS ENVOI] ⭐ Bitcoin — actu crypto | H100 perd 92,8 bitcoins lors de liquidations sur Deribit quelques jours après le lancement de son pool de trading actif
+(H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool)
+2026-12-07 22:07:08  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Smarter Web vend 805 bitcoins à 44 400 $ pour rembourser son prêt à Coinbase
+(Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan)
+2026-12-07 22:07:09  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Strive (ASST) achète 758 bitcoins pour 34,6 millions de dollars et revendique la 2e place parmi les détenteurs publics
+(Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot)
+2026-12-07 22:07:10  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Strategy (MSTR) achète 500 bitcoins à 48 270 $ et dépense 293 M $ en STRC
+(Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC)
+2026-12-07 22:07:11  [SANS ENVOI] ⭐ Bitcoin — actu crypto | L’auteur de « Père riche, père pauvre », Robert Kiyosaki, abandonne le Bitcoin par crainte de l’IA
+(‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears)
+2026-12-07 22:07:12  [SANS ENVOI] ⭐ Bitcoin — actu crypto | Le cours du Bitcoin rebondit au-dessus de 47 000 $ un jour après avoir flirté avec les 40 000 $
+(Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000)
+2026-12-07 22:07:12  [SANS ENVOI] ☀️ Résumé crypto du 07/12 | Meilleurs nouveaux tokens :
+• WORTH (solana) 8/10
+• TECH (solana) 8/10
+• STOIC (base) 7/10
+• MIAOMIAO (solana) 5/10
+
+Tendances : Official Trump (TRUMP), Bitcoin (BTC), Pudgy Penguins (PENGU), ZetaChain (ZETA), Starknet (STRK), Bless (BLESS), Hyperliquid (HYPE)
+Arnaques écartées : 0
+
+Actus fortes :
+• BlackRock et Fidelity soutiennent un plan visant à protéger le Bitcoin des attaques quantiques
+• Le Bitcoin oscille en dessous de 50 000 $ alors que l’action Tesla chute après l’échec des négociations de fusion avec S
+• Strategy achète 500 bitcoins malgré 24 milliards de dollars de pertes non réalisées
+• Les risques de sécurité liés à l’IA pour le bitcoin sont plus difficiles à prévoir que les menaces quantiques
+• L’offre de Bitcoins exposés au risque quantique diminue de 3,7 % alors qu’un ancien mineur déplace 714 millions de dolla
+
+💶 Portefeuille fictif (depuis le 07/12/2026) : 100.00 € pour 100 € au départ (+0 %) · 0 mises en cours · 0 terminées
+2026-12-07 22:07:12  Premier passage fait en silence (mémorisation de l'existant).

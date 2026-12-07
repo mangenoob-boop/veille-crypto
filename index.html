@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille crypto — tableau de bord</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{--bg:#0f1115;--card:#181b22;--txt:#e8eaf0;--mute:#8b93a7;--vert:#22c55e;--rouge:#ef4444;--bleu:#60a5fa;--or:#f5b84b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{padding:18px 18px 6px}
+  h1{margin:0;font-size:22px}
+  .maj{color:var(--mute);font-size:13px}
+  main{display:grid;gap:14px;padding:12px 14px 30px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{background:var(--card);border-radius:14px;padding:16px;min-width:0}
+  .card h2{margin:0 0 10px;font-size:16px;color:var(--bleu)}
+  .big{font-size:30px;font-weight:700}
+  .pos{color:var(--vert)} .neg{color:var(--rouge)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:6px 4px;border-bottom:1px solid #262a35;vertical-align:top}
+  th{color:var(--mute);font-weight:600}
+  a{color:var(--bleu)}
+  .note{display:inline-block;min-width:34px;text-align:center;border-radius:8px;padding:1px 6px;font-weight:700}
+  .n8{background:#14532d;color:#bbf7d0}.n6{background:#3f3a12;color:#fde68a}.n0{background:#3b1d1d;color:#fecaca}
+  .mute{color:var(--mute)} .scroll{max-height:420px;overflow:auto}
+  .avert{grid-column:1/-1;color:var(--mute);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>🔎 Veille crypto</h1>
+  <div class="maj" id="maj">Chargement…</div>
+</header>
+<main>
+  <section class="card">
+    <h2>💶 Portefeuille fictif</h2>
+    <div class="big" id="pfTotal">—</div>
+    <div class="mute" id="pfDetail"></div>
+    <canvas id="pfChart" height="170"></canvas>
+  </section>
+
+  <section class="card">
+    <h2>🎯 Fiabilité des notes</h2>
+    <div class="mute">Variation moyenne d'un token selon sa note, 24 h et 72 h après le signal.</div>
+    <canvas id="fiabChart" height="190"></canvas>
+    <div class="mute" id="fiabTxt"></div>
+  </section>
+
+  <section class="card">
+    <h2>⭐ Mes cryptos</h2>
+    <table id="mesT"><thead><tr><th>Crypto</th><th>Prix</th><th>24 h</th></tr></thead><tbody></tbody></table>
+    <canvas id="mesChart" height="150"></canvas>
+  </section>
+
+  <section class="card" style="grid-column:1/-1">
+    <h2>🆕 Derniers tokens repérés</h2>
+    <div class="scroll"><table id="tokT"><thead><tr><th>Date</th><th>Token</th><th>Note</th><th>Résultat 72 h</th><th>Détails</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>🧾 Mises fictives en cours</h2>
+    <div class="scroll"><table id="pfT"><thead><tr><th>Token</th><th>Mise</th><th>Valeur</th><th>Depuis</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>📰 Actus importantes</h2>
+    <div class="scroll"><table id="actuT"><tbody></tbody></table></div>
+  </section>
+
+  <div class="avert">Outil de veille en lecture seule. Ce n'est pas un conseil en investissement : les tokens récents sont très risqués. Mises fictives uniquement.</div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const bust = () => '?t=' + Date.now();
+async function txt(f){ try{ const r = await fetch(f + bust()); return r.ok ? await r.text() : ''; }catch(e){ return ''; } }
+function csv(t){
+  t = t.replace(/^﻿/, '').trim(); if(!t) return [];
+  const rows = [];
+  for(const line of t.split(/\r?\n/)){
+    const out=[]; let cur='', q=false;
+    for(let i=0;i<line.length;i++){ const c=line[i];
+      if(q){ if(c=='"'&&line[i+1]=='"'){cur+='"';i++;} else if(c=='"') q=false; else cur+=c; }
+      else if(c=='"') q=true; else if(c==';'){ out.push(cur); cur=''; } else cur+=c; }
+    out.push(cur); rows.push(out);
+  }
+  const h = rows.shift(); return rows.map(r => Object.fromEntries(h.map((k,i)=>[k,r[i]??''])));
+}
+const num = x => parseFloat(String(x).replace(',', '.')) || 0;
+const cls = v => v > 0 ? 'pos' : (v < 0 ? 'neg' : '');
+const pct = v => (v > 0 ? '+' : '') + v.toFixed(0) + ' %';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+Chart.defaults.color = '#8b93a7'; Chart.defaults.borderColor = '#262a35';
+
+(async () => {
+  const [maj, sig, sui, hp, hm, pfj] = await Promise.all([
+    txt('derniere_maj.txt'), txt('journal_signaux.csv'), txt('journal_suivi.csv'),
+    txt('historique_portefeuille.csv'), txt('historique_mes_cryptos.csv'), txt('portefeuille_fictif.json')]);
+  $('maj').textContent = maj ? 'Dernière mise à jour : ' + maj.trim() + ' · actualisée toutes les 15 min' : 'Pas encore de données.';
+
+  // Portefeuille fictif
+  const H = csv(hp); let pf = {}; try{ pf = JSON.parse(pfj||'{}'); }catch(e){}
+  const depart = num(pf.depart || 100);
+  if(H.length){
+    const last = num(H[H.length-1].valeur_eur), v = (last/depart-1)*100;
+    $('pfTotal').innerHTML = last.toFixed(2) + ' € <span class="' + cls(v) + '" style="font-size:18px">' + pct(v) + '</span>';
+    $('pfDetail').textContent = 'Départ : ' + depart.toFixed(0) + ' € le ' + (pf.debut||'?') + ' · ' + Object.keys(pf.ouvertes||{}).length + ' mises en cours · ' + (pf.fermees||0) + ' terminées';
+    new Chart($('pfChart'), {type:'line', data:{labels:H.map(r=>r.date.slice(5)), datasets:[
+      {data:H.map(r=>num(r.valeur_eur)), borderColor:'#22c55e', backgroundColor:'rgba(34,197,94,.12)', fill:true, pointRadius:0, tension:.25},
+      {data:H.map(()=>depart), borderColor:'#8b93a7', borderDash:[5,5], pointRadius:0}]},
+      options:{plugins:{legend:{display:false}}, scales:{x:{ticks:{maxTicksLimit:6}}}}});
+  } else $('pfTotal').textContent = depart.toFixed(2) + ' €';
+  const tb = $('pfT').querySelector('tbody');
+  for(const p of Object.values(pf.ouvertes||{})){
+    const v=(p.valeur/p.mise-1)*100, h=((Date.now()/1000-p.t0)/3600).toFixed(0);
+    tb.insertAdjacentHTML('beforeend', `<tr><td><a href="${esc(p.url)}" target="_blank">${esc(p.nom)}</a></td><td>${p.mise.toFixed(0)} €</td><td class="${cls(v)}">${p.valeur.toFixed(2)} € (${pct(v)})</td><td>${h} h</td></tr>`);
+  }
+  if(!tb.children.length) tb.innerHTML = '<tr><td colspan="4" class="mute">Aucune mise en cours.</td></tr>';
+
+  // Fiabilité des notes
+  const S = csv(sui), bandes = ['0-5','6-7','8-10'], bande = n => n>=8?'8-10':(n>=6?'6-7':'0-5');
+  const agg = {}; for(const r of S){ const k = bande(num(r.note)) + '|' + r.apres; (agg[k] ||= []).push(num(r['variation_%'])); }
+  const moy = (b,h) => { const a = agg[b+'|'+h]; return a ? a.reduce((x,y)=>x+y,0)/a.length : null; };
+  new Chart($('fiabChart'), {type:'bar', data:{labels:bandes.map(b=>'notes '+b), datasets:[
+    {label:'24 h', data:bandes.map(b=>moy(b,'24 h')), backgroundColor:'#60a5fa'},
+    {label:'72 h', data:bandes.map(b=>moy(b,'72 h')), backgroundColor:'#f5b84b'}]},
+    options:{scales:{y:{ticks:{callback:v=>v+' %'}}}}});
+  const gagn = b => { const a = agg[b+'|72 h']||[]; return a.length ? Math.round(100*a.filter(x=>x>0).length/a.length)+' % en hausse à 72 h ('+a.length+' tokens)' : 'pas encore de recul'; };
+  $('fiabTxt').innerHTML = bandes.map(b=>'<b>'+b+'</b> : '+gagn(b)).join('<br>');
+
+  // Derniers tokens + résultat 72 h
+  const G = csv(sig), res = {}; for(const r of S) if(r.apres=='72 h') res[r.nom] = r;
+  const tk = $('tokT').querySelector('tbody');
+  for(const r of G.filter(r=>r.type=='NOUVEAU TOKEN').slice(-40).reverse()){
+    const n = num(r.note), c = n>=8?'n8':(n>=6?'n6':'n0'), x = res[r.nom];
+    const out = x ? `<span class="${cls(num(x['variation_%']))}">${pct(num(x['variation_%']))}</span> <span class="mute">${esc(x.verdict)}</span>` : '<span class="mute">en attente</span>';
+    tk.insertAdjacentHTML('beforeend', `<tr><td>${esc(r.date.slice(5))}</td><td><a href="${esc(r.lien)}" target="_blank">${esc(r.nom)}</a></td><td><span class="note ${c}">${n}</span></td><td>${out}</td><td class="mute">${esc(r.detail)}</td></tr>`);
+  }
+  if(!tk.children.length) tk.innerHTML = '<tr><td colspan="5" class="mute">Aucun token pour l’instant.</td></tr>';
+
+  // Actus
+  const at = $('actuT').querySelector('tbody');
+  for(const r of G.filter(r=>r.type=='ACTU' && r.note).slice(-20).reverse())
+    at.insertAdjacentHTML('beforeend', `<tr><td class="mute">${esc(r.date.slice(5))}</td><td>${esc(r.note)}<br><a href="${esc(r.lien)}" target="_blank">${esc(r.nom)}</a></td></tr>`);
+  if(!at.children.length) at.innerHTML = '<tr><td class="mute">Aucune actu importante pour l’instant.</td></tr>';
+
+  // Mes cryptos
+  const M = csv(hm), par = {}; for(const r of M) (par[r.id] ||= []).push(r);
+  const mt = $('mesT').querySelector('tbody'), ds = [], couleurs = ['#22c55e','#60a5fa','#f5b84b','#e879f9','#f87171','#2dd4bf'];
+  let i = 0;
+  for(const [id, rs] of Object.entries(par)){
+    const l = rs[rs.length-1], v = num(l.var_24h_pct);
+    mt.insertAdjacentHTML('beforeend', `<tr><td><a href="https://www.coingecko.com/fr/pieces/${esc(id)}" target="_blank">${esc(l.nom)}</a></td><td>${num(l.prix_eur).toLocaleString('fr-FR',{maximumSignificantDigits:6})} €</td><td class="${cls(v)}">${(v>0?'+':'')+v.toFixed(1)} %</td></tr>`);
+    const p0 = num(rs[0].prix_eur) || 1;
+    ds.push({label:l.nom, data:rs.slice(-168).map(r=>(num(r.prix_eur)/p0-1)*100), borderColor:couleurs[i++%6], pointRadius:0, tension:.25});
+  }
+  if(ds.length){
+    const lab = (par[Object.keys(par)[0]]||[]).slice(-168).map(r=>r.date.slice(5));
+    new Chart($('mesChart'), {type:'line', data:{labels:lab, datasets:ds}, options:{scales:{x:{ticks:{maxTicksLimit:5}}, y:{ticks:{callback:v=>v.toFixed(0)+' %'}}}}});
+  } else mt.innerHTML = '<tr><td colspan="3" class="mute">Pas encore de données.</td></tr>';
+})();
+</script>
+</body>
+</html>

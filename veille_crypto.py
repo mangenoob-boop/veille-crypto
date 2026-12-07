@@ -389,6 +389,12 @@ def pf_mettre_a_jour(cfg, seen):
                       [f"{datetime.now():%Y-%m-%d %H:%M}", f"VENTE ({raison})", p['nom'], f"{p['mise']:.2f}", f"{valeur:.2f}",
                        f"{(valeur / p['mise'] - 1) * 100:.0f}", f"{pf['cash']:.2f}"])
     save(PORTEF, pf)
+    cle = f"pfh:{datetime.now():%Y-%m-%d %H}"
+    if cle not in seen:
+        seen[cle] = time.time()
+        total = pf['cash'] + sum(p['valeur'] for p in pf['ouvertes'].values())
+        write_csv(ROOT / 'historique_portefeuille.csv', ['date', 'valeur_eur', 'mises_en_cours'],
+                  [f"{datetime.now():%Y-%m-%d %H:%M}", f"{total:.2f}", len(pf['ouvertes'])])
 
 
 def pf_resume(cfg):
@@ -427,6 +433,13 @@ def scan_mes_cryptos(cfg, seen):
                    f"Prix : {prix:,.4g} €".replace(',', ' '), 4, ['moneybag'],
                    f"https://www.coingecko.com/fr/pieces/{c['id']}")
             journal('MES CRYPTOS', nom, '', f"1 h {v1:+.1f} % · 24 h {v24:+.1f} % · {prix:.6g} €", '')
+    cle = f"mch:{datetime.now():%Y-%m-%d %H}"
+    if cle not in seen:
+        seen[cle] = time.time()
+        for c in coins:
+            write_csv(ROOT / 'historique_mes_cryptos.csv', ['date', 'id', 'nom', 'prix_eur', 'var_24h_pct'],
+                      [f"{datetime.now():%Y-%m-%d %H:%M}", c['id'], c.get('name'), c.get('current_price'),
+                       f"{fnum(c.get('price_change_percentage_24h_in_currency') or c.get('price_change_percentage_24h')):.2f}"])
     seen['_noms_mes_cryptos'] = {k: list(v) for k, v in noms.items()}
     seen['_noms_mes_cryptos_t'] = time.time()
 
@@ -579,6 +592,7 @@ def un_tour(cfg):
             fn(cfg, seen)
         except Exception as e:
             log(f"{fn.__name__} ERREUR : {e}")
+    (ROOT / 'derniere_maj.txt').write_text(f"{datetime.now():%d/%m/%Y %H:%M}", encoding='utf-8')
     trs = [k for k in seen if k.startswith('_tr:')]
     for k in trs[:-500]:
         seen.pop(k, None)

@@ -1,7 +1,38 @@
 {
- "cash": 100,
+ "cash": 70,
  "depart": 100,
- "ouvertes": {},
+ "ouvertes": {
+  "solana:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
+   "nom": "MIM (solana)",
+   "mise": 10,
+   "prix0": 0.0007654,
+   "t0": 1796713309.6088731,
+   "url": "https://dexscreener.com/solana/2zxdjf35pxrrhwandav7qbi6xfpsw8cun86oqzxfrkk8",
+   "chain": "solana",
+   "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+   "valeur": 10.0
+  },
+  "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
+   "nom": "GRINDOOR (solana)",
+   "mise": 10,
+   "prix0": 0.0003851,
+   "t0": 1796713310.1699727,
+   "url": "https://dexscreener.com/solana/envgx8fwtoimw6lpfjdc9ywq2sn8txfytqfpx7bx87o6",
+   "chain": "solana",
+   "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+   "valeur": 10.0
+  },
+  "solana:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
+   "nom": "Flokimas (solana)",
+   "mise": 10,
+   "prix0": 0.0005375,
+   "t0": 1796713311.0862107,
+   "url": "https://dexscreener.com/solana/nhpbcspxtqvj9bapm9u4meakwex86uryxyabm1qg3yp",
+   "chain": "solana",
+   "addr": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+   "valeur": 10.0
+  }
+ },
  "fermees": 0,
  "debut": "07/12/2026"
 }

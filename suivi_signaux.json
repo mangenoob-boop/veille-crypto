@@ -42,5 +42,49 @@
   "prix0": 8.853e-05,
   "liq0": 21165.38,
   "faits": []
+ },
+ "bsc:0x0691DFE5e798e341315EDCFD835b667261b620F0": {
+  "nom": "SI (bsc)",
+  "chain": "bsc",
+  "addr": "0x0691DFE5e798e341315EDCFD835b667261b620F0",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0xe062f50d1a1dbd85e97c89b2947a31947e3a6789",
+  "t0": 1796713308.6117003,
+  "prix0": 0.1786,
+  "liq0": 428202.7,
+  "faits": []
+ },
+ "solana:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
+  "nom": "MIM (solana)",
+  "chain": "solana",
+  "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/2zxdjf35pxrrhwandav7qbi6xfpsw8cun86oqzxfrkk8",
+  "t0": 1796713309.608794,
+  "prix0": 0.0007654,
+  "liq0": 59278.62,
+  "faits": []
+ },
+ "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
+  "nom": "GRINDOOR (solana)",
+  "chain": "solana",
+  "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/envgx8fwtoimw6lpfjdc9ywq2sn8txfytqfpx7bx87o6",
+  "t0": 1796713310.1699145,
+  "prix0": 0.0003851,
+  "liq0": 41483.49,
+  "faits": []
+ },
+ "solana:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
+  "nom": "Flokimas (solana)",
+  "chain": "solana",
+  "addr": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/nhpbcspxtqvj9bapm9u4meakwex86uryxyabm1qg3yp",
+  "t0": 1796713311.0860205,
+  "prix0": 0.0005375,
+  "liq0": 47865.47,
+  "faits": []
  }
 }

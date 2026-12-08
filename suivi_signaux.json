@@ -86,5 +86,60 @@
   "prix0": 0.0005375,
   "liq0": 47865.47,
   "faits": []
+ },
+ "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": {
+  "nom": "jim (solana)",
+  "chain": "solana",
+  "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/k4apcjjyjp8s7fcbxifaf4kghht9r3sgztjidga4eaj",
+  "t0": 1796758184.512301,
+  "prix0": 0.0002792,
+  "liq0": 54992.07,
+  "faits": []
+ },
+ "solana:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": {
+  "nom": "SHITCAT (solana)",
+  "chain": "solana",
+  "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/4rvo8dksndcsfqwaa3ak27mu4dsrrzqi8ivem7gp5j4v",
+  "t0": 1796758185.0153768,
+  "prix0": 0.0001024,
+  "liq0": 20353.99,
+  "faits": []
+ },
+ "ethereum:0x2ad233FDc949125Ce0BEA2Bc0275aE208Df0763f": {
+  "nom": "LIZ (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x2ad233FDc949125Ce0BEA2Bc0275aE208Df0763f",
+  "note": 7,
+  "url": "https://dexscreener.com/ethereum/0xe3d56e0644ebafa1c61c6e6b7c9adf23ffc6bd86",
+  "t0": 1796758185.4741645,
+  "prix0": 0.01932,
+  "liq0": 46771.53,
+  "faits": []
+ },
+ "solana:DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump": {
+  "nom": "NOTHING (solana)",
+  "chain": "solana",
+  "addr": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/efzkqajn32pu5caxfxwapxsv4bdflwzmhgn94fej6wtj",
+  "t0": 1796758185.8224666,
+  "prix0": 0.0001102,
+  "liq0": 21146.67,
+  "faits": []
+ },
+ "solana:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
+  "nom": "URANUS (solana)",
+  "chain": "solana",
+  "addr": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/4u33wkmutzdi8wv4ziq4ekbyafxjkuchbm8ex4ovzs8y",
+  "t0": 1796758187.5591836,
+  "prix0": 0.000159,
+  "liq0": 27448.25,
+  "faits": []
  }
 }

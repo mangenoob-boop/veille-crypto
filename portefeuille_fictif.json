@@ -1,5 +1,5 @@
 {
- "cash": 70,
+ "cash": 50,
  "depart": 100,
  "ouvertes": {
   "solana:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
@@ -10,7 +10,7 @@
    "url": "https://dexscreener.com/solana/2zxdjf35pxrrhwandav7qbi6xfpsw8cun86oqzxfrkk8",
    "chain": "solana",
    "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
-   "valeur": 10.0
+   "valeur": 0.02129605435066632
   },
   "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
    "nom": "GRINDOOR (solana)",
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/solana/envgx8fwtoimw6lpfjdc9ywq2sn8txfytqfpx7bx87o6",
    "chain": "solana",
    "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
-   "valeur": 10.0
+   "valeur": 6.88911970916645
   },
   "solana:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
    "nom": "Flokimas (solana)",
@@ -30,6 +30,26 @@
    "url": "https://dexscreener.com/solana/nhpbcspxtqvj9bapm9u4meakwex86uryxyabm1qg3yp",
    "chain": "solana",
    "addr": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+   "valeur": 0.02550697674418605
+  },
+  "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": {
+   "nom": "jim (solana)",
+   "mise": 10,
+   "prix0": 0.0002792,
+   "t0": 1796758184.5124207,
+   "url": "https://dexscreener.com/solana/k4apcjjyjp8s7fcbxifaf4kghht9r3sgztjidga4eaj",
+   "chain": "solana",
+   "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+   "valeur": 10.0
+  },
+  "solana:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": {
+   "nom": "SHITCAT (solana)",
+   "mise": 10,
+   "prix0": 0.0001024,
+   "t0": 1796758185.0154574,
+   "url": "https://dexscreener.com/solana/4rvo8dksndcsfqwaa3ak27mu4dsrrzqi8ivem7gp5j4v",
+   "chain": "solana",
+   "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
    "valeur": 10.0
   }
  },

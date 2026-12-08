@@ -131,3 +131,4 @@ Actus fortes :
 
 💶 Portefeuille fictif (depuis le 07/12/2026) : 100.00 € pour 100 € au départ (+0 %) · 0 mises en cours · 0 terminées
 2026-12-07 22:07:12  Premier passage fait en silence (mémorisation de l'existant).
+2026-12-08 20:30:16  Flux indisponible (https://decrypt.co/feed) : The read operation timed out

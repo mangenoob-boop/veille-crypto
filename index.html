@@ -9,7 +9,10 @@
   :root{--bg:#0f1115;--card:#181b22;--txt:#e8eaf0;--mute:#8b93a7;--vert:#22c55e;--rouge:#ef4444;--bleu:#60a5fa;--or:#f5b84b}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-  header{padding:18px 18px 6px}
+  header{padding:12px 18px 8px;position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  header .t{flex:1;min-width:0}
+  #btnTr{border:0;border-radius:20px;padding:8px 14px;font:600 14px system-ui;cursor:pointer;background:#262a35;color:var(--txt)}
+  #btnTr.on{background:var(--bleu);color:#0f1115}
   h1{margin:0;font-size:22px}
   .maj{color:var(--mute);font-size:13px}
   main{display:grid;gap:14px;padding:12px 14px 30px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
@@ -29,8 +32,9 @@
 </head>
 <body>
 <header>
-  <h1>🔎 Veille crypto</h1>
-  <div class="maj" id="maj">Chargement…</div>
+  <div class="t"><h1>🔎 Veille crypto</h1>
+  <div class="maj" id="maj">Chargement…</div></div>
+  <button id="btnTr" type="button"></button>
 </header>
 <main>
   <section class="card">
@@ -72,6 +76,17 @@
 </main>
 <script>
 const $ = id => document.getElementById(id);
+// Bouton « Tout traduire » : quand il est actif, chaque lien s'ouvre déjà traduit en français
+let TR = true; try{ TR = localStorage.getItem('trad') !== '0'; }catch(e){}
+function majBtn(){ const b=$('btnTr'); b.textContent = TR ? '🇫🇷 Traduction : OUI' : '🇬🇧 Traduction : NON'; b.classList.toggle('on', TR); }
+majBtn();
+$('btnTr').onclick = () => { TR = !TR; try{ localStorage.setItem('trad', TR?'1':'0'); }catch(e){} majBtn(); };
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="http"]'); if(!a || !TR) return;
+  if(a.href.includes('/fr/') || a.href.includes('translate.google')) return;
+  e.preventDefault();
+  window.open('https://translate.google.com/translate?sl=auto&tl=fr&u=' + encodeURIComponent(a.href), '_blank');
+});
 const bust = () => '?t=' + Date.now();
 async function txt(f){ try{ const r = await fetch(f + bust()); return r.ok ? await r.text() : ''; }catch(e){ return ''; } }
 function csv(t){

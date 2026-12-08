@@ -84,6 +84,13 @@ def read_csv(path):
         return list(csv.DictReader(f, delimiter=';'))
 
 
+def lien_fr(cfg, url):
+    """Ouvre la page déjà traduite en français (Google Traduction) si la traduction auto est active."""
+    if not cfg.get('traduction_auto') or not url or '/fr/' in url or 'translate.google' in url:
+        return url
+    return 'https://translate.google.com/translate?sl=auto&tl=fr&u=' + urllib.parse.quote(url, safe='')
+
+
 # ---------- notifications ----------
 def notify(cfg, title, message, priority=3, tags=None, click=None):
     topic = cfg.get('ntfy_topic', '').strip()
@@ -94,7 +101,7 @@ def notify(cfg, title, message, priority=3, tags=None, click=None):
     if tags:
         body['tags'] = tags
     if click:
-        body['click'] = click
+        body['click'] = lien_fr(cfg, click)
     req = urllib.request.Request(cfg.get('ntfy_serveur', 'https://ntfy.sh').rstrip('/'),
                                  data=json.dumps(body).encode('utf-8'),
                                  headers={'Content-Type': 'application/json', 'User-Agent': UA['User-Agent']})

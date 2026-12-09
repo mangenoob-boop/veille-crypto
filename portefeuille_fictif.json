@@ -1,5 +1,5 @@
 {
- "cash": 50,
+ "cash": 40,
  "depart": 100,
  "ouvertes": {
   "solana:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
@@ -10,7 +10,7 @@
    "url": "https://dexscreener.com/solana/2zxdjf35pxrrhwandav7qbi6xfpsw8cun86oqzxfrkk8",
    "chain": "solana",
    "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
-   "valeur": 0.02129605435066632
+   "valeur": 0.021701071335249546
   },
   "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
    "nom": "GRINDOOR (solana)",
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/solana/envgx8fwtoimw6lpfjdc9ywq2sn8txfytqfpx7bx87o6",
    "chain": "solana",
    "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
-   "valeur": 6.88911970916645
+   "valeur": 0.03430277849909115
   },
   "solana:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
    "nom": "Flokimas (solana)",
@@ -30,7 +30,7 @@
    "url": "https://dexscreener.com/solana/nhpbcspxtqvj9bapm9u4meakwex86uryxyabm1qg3yp",
    "chain": "solana",
    "addr": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-   "valeur": 0.02550697674418605
+   "valeur": 0.025079069767441863
   },
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": {
    "nom": "jim (solana)",
@@ -40,7 +40,7 @@
    "url": "https://dexscreener.com/solana/k4apcjjyjp8s7fcbxifaf4kghht9r3sgztjidga4eaj",
    "chain": "solana",
    "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
-   "valeur": 10.0
+   "valeur": 4.795845272206304
   },
   "solana:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": {
    "nom": "SHITCAT (solana)",
@@ -50,6 +50,16 @@
    "url": "https://dexscreener.com/solana/4rvo8dksndcsfqwaa3ak27mu4dsrrzqi8ivem7gp5j4v",
    "chain": "solana",
    "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
+   "valeur": 0.12060546875000001
+  },
+  "solana:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": {
+   "nom": "UEI (solana)",
+   "mise": 10,
+   "prix0": 0.0006598,
+   "t0": 1796789796.4274504,
+   "url": "https://dexscreener.com/solana/chnkwcm9vqzwnjgayv4eqm95rn3pffea26cchq8i9o2t",
+   "chain": "solana",
+   "addr": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
    "valeur": 10.0
   }
  },

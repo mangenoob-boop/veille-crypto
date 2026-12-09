@@ -8,7 +8,9 @@
   "t0": 1796677564.1473022,
   "prix0": 4.826e-05,
   "liq0": 23942.66,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw": {
   "nom": "MIAOMIAO (solana)",
@@ -19,7 +21,9 @@
   "t0": 1796677564.766549,
   "prix0": 0.0001383,
   "liq0": 25412.6,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump": {
   "nom": "WORTH (solana)",
@@ -30,7 +34,9 @@
   "t0": 1796677565.1238716,
   "prix0": 0.0001985,
   "liq0": 28454.78,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech": {
   "nom": "TECH (solana)",
@@ -41,7 +47,9 @@
   "t0": 1796677565.5091352,
   "prix0": 8.853e-05,
   "liq0": 21165.38,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x0691DFE5e798e341315EDCFD835b667261b620F0": {
   "nom": "SI (bsc)",
@@ -140,6 +148,39 @@
   "t0": 1796758187.5591836,
   "prix0": 0.000159,
   "liq0": 27448.25,
+  "faits": []
+ },
+ "solana:4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump": {
+  "nom": "DUGE (solana)",
+  "chain": "solana",
+  "addr": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/ehnfkq4peetca6mxfhcs1zgrercp7k1nybgm6mym4q19",
+  "t0": 1796789794.2942114,
+  "prix0": 0.0003302,
+  "liq0": 37762.76,
+  "faits": []
+ },
+ "bsc:0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE": {
+  "nom": "梁杰才 (bsc)",
+  "chain": "bsc",
+  "addr": "0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0x1ae622b05db1a0d3db094524fd4170dfb2263483",
+  "t0": 1796789795.1956065,
+  "prix0": 0.0007874,
+  "liq0": 37074.31,
+  "faits": []
+ },
+ "solana:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": {
+  "nom": "UEI (solana)",
+  "chain": "solana",
+  "addr": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+  "note": 10,
+  "url": "https://dexscreener.com/solana/chnkwcm9vqzwnjgayv4eqm95rn3pffea26cchq8i9o2t",
+  "t0": 1796789796.4273548,
+  "prix0": 0.0006598,
+  "liq0": 53537.21,
   "faits": []
  }
 }

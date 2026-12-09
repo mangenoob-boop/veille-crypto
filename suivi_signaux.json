@@ -60,7 +60,9 @@
   "t0": 1796713308.6117003,
   "prix0": 0.1786,
   "liq0": 428202.7,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
   "nom": "MIM (solana)",
@@ -71,7 +73,9 @@
   "t0": 1796713309.608794,
   "prix0": 0.0007654,
   "liq0": 59278.62,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
   "nom": "GRINDOOR (solana)",
@@ -82,7 +86,9 @@
   "t0": 1796713310.1699145,
   "prix0": 0.0003851,
   "liq0": 41483.49,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
   "nom": "Flokimas (solana)",
@@ -93,7 +99,9 @@
   "t0": 1796713311.0860205,
   "prix0": 0.0005375,
   "liq0": 47865.47,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": {
   "nom": "jim (solana)",
@@ -181,6 +189,28 @@
   "t0": 1796789796.4273548,
   "prix0": 0.0006598,
   "liq0": 53537.21,
+  "faits": []
+ },
+ "base:0x42666Ca9bC01F2fd61187EACB1aF01d31260fee1": {
+  "nom": "CHIPS (base)",
+  "chain": "base",
+  "addr": "0x42666Ca9bC01F2fd61187EACB1aF01d31260fee1",
+  "note": 7,
+  "url": "https://dexscreener.com/base/0x74762caa87285d5c4493710a1d05bd02cb26f2ce5fab839e71623a37fcc5c251",
+  "t0": 1796839877.3904881,
+  "prix0": 3.31e-05,
+  "liq0": 27598.96,
+  "faits": []
+ },
+ "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": {
+  "nom": "BELG (bsc)",
+  "chain": "bsc",
+  "addr": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777",
+  "note": 9,
+  "url": "https://dexscreener.com/bsc/0x8791faee4fcdb72b6b6a743b792fe8573f5bea40",
+  "t0": 1796839878.2452614,
+  "prix0": 0.0002708,
+  "liq0": 41129.21,
   "faits": []
  }
 }

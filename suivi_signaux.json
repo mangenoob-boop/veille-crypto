@@ -1,56 +1,4 @@
 {
- "base:0x5A637E30cfB0E80304fda40a95A819df4879ccCC": {
-  "nom": "STOIC (base)",
-  "chain": "base",
-  "addr": "0x5A637E30cfB0E80304fda40a95A819df4879ccCC",
-  "note": 7,
-  "url": "https://dexscreener.com/base/0x24330d7ba6fa1717ebbbdd5ba91e0aac3a03159972811dfdb2a088d3146c8401",
-  "t0": 1796677564.1473022,
-  "prix0": 4.826e-05,
-  "liq0": 23942.66,
-  "faits": [
-   24
-  ]
- },
- "solana:BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw": {
-  "nom": "MIAOMIAO (solana)",
-  "chain": "solana",
-  "addr": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/6vrmdea2hgi8jn6fcfn8k4mnc6eoynmcjmsbse9nsgcx",
-  "t0": 1796677564.766549,
-  "prix0": 0.0001383,
-  "liq0": 25412.6,
-  "faits": [
-   24
-  ]
- },
- "solana:DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump": {
-  "nom": "WORTH (solana)",
-  "chain": "solana",
-  "addr": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/6k978baanimbe6txidhzwpcso2ibmjmoaqmmmmbffcil",
-  "t0": 1796677565.1238716,
-  "prix0": 0.0001985,
-  "liq0": 28454.78,
-  "faits": [
-   24
-  ]
- },
- "solana:7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech": {
-  "nom": "TECH (solana)",
-  "chain": "solana",
-  "addr": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/efsvdjs2prngc3scwzz7qfxzghb6ecwat4bw8rik7kue",
-  "t0": 1796677565.5091352,
-  "prix0": 8.853e-05,
-  "liq0": 21165.38,
-  "faits": [
-   24
-  ]
- },
  "bsc:0x0691DFE5e798e341315EDCFD835b667261b620F0": {
   "nom": "SI (bsc)",
   "chain": "bsc",
@@ -216,7 +164,9 @@
   "t0": 1796839877.3904881,
   "prix0": 3.31e-05,
   "liq0": 27598.96,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": {
   "nom": "BELG (bsc)",
@@ -227,7 +177,9 @@
   "t0": 1796839878.2452614,
   "prix0": 0.0002708,
   "liq0": 41129.21,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x67b9097D9d142D7bA8a3408321d025D1AfB2c623": {
   "nom": "EXCLUSIVE (bsc)",
@@ -326,6 +278,39 @@
   "t0": 1796888266.5080278,
   "prix0": 0.00171,
   "liq0": 264899.89,
+  "faits": []
+ },
+ "solana:6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump": {
+  "nom": "QWOJAK (solana)",
+  "chain": "solana",
+  "addr": "6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/zlohg8opsjpjuacclkeuj7u5zursmn9w2uaqdksmfdt",
+  "t0": 1796949686.3103178,
+  "prix0": 0.000129,
+  "liq0": 22642.57,
+  "faits": []
+ },
+ "solana:KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
+  "nom": "CLAVTOSHI (solana)",
+  "chain": "solana",
+  "addr": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/12jjhfqf1gbh82uv3hkifcf98aslbiwpub1pdxkdhkvk",
+  "t0": 1796949686.9568462,
+  "prix0": 0.0003042,
+  "liq0": 44839.95,
+  "faits": []
+ },
+ "base:0x68dfBCc2Ec99A8EdF8b38D90501dBC4B83E4Fee1": {
+  "nom": "BABYBTC (base)",
+  "chain": "base",
+  "addr": "0x68dfBCc2Ec99A8EdF8b38D90501dBC4B83E4Fee1",
+  "note": 5,
+  "url": "https://dexscreener.com/base/0xb5bd778aacac70e23742d863bcdfc5647966b53a3331798cbce4de44e16368e4",
+  "t0": 1796949688.7005286,
+  "prix0": 3.674e-05,
+  "liq0": 32060.32,
   "faits": []
  }
 }

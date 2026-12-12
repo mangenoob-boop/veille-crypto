@@ -1,30 +1,4 @@
 {
- "base:0x42666Ca9bC01F2fd61187EACB1aF01d31260fee1": {
-  "nom": "CHIPS (base)",
-  "chain": "base",
-  "addr": "0x42666Ca9bC01F2fd61187EACB1aF01d31260fee1",
-  "note": 7,
-  "url": "https://dexscreener.com/base/0x74762caa87285d5c4493710a1d05bd02cb26f2ce5fab839e71623a37fcc5c251",
-  "t0": 1796839877.3904881,
-  "prix0": 3.31e-05,
-  "liq0": 27598.96,
-  "faits": [
-   24
-  ]
- },
- "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": {
-  "nom": "BELG (bsc)",
-  "chain": "bsc",
-  "addr": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777",
-  "note": 9,
-  "url": "https://dexscreener.com/bsc/0x8791faee4fcdb72b6b6a743b792fe8573f5bea40",
-  "t0": 1796839878.2452614,
-  "prix0": 0.0002708,
-  "liq0": 41129.21,
-  "faits": [
-   24
-  ]
- },
  "bsc:0x67b9097D9d142D7bA8a3408321d025D1AfB2c623": {
   "nom": "EXCLUSIVE (bsc)",
   "chain": "bsc",
@@ -190,7 +164,9 @@
   "t0": 1797004173.2923155,
   "prix0": 0.0001456,
   "liq0": 24363.1,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup": {
   "nom": "PERPUP (solana)",
@@ -201,7 +177,9 @@
   "t0": 1797004173.8451822,
   "prix0": 0.0001532,
   "liq0": 35675.29,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:3oWzLH1zsnN6LoXqKKeKrbsBXmV2QttjiixcoKs6SjZf": {
   "nom": "SPEED (solana)",
@@ -212,7 +190,9 @@
   "t0": 1797004174.4523106,
   "prix0": 0.0004,
   "liq0": 80000.38,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": {
   "nom": "PUNCH (solana)",
@@ -223,7 +203,9 @@
   "t0": 1797004175.8037658,
   "prix0": 0.0002784,
   "liq0": 34874.7,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": {
   "nom": "BITPE (solana)",
@@ -234,7 +216,9 @@
   "t0": 1797004176.304323,
   "prix0": 0.001418,
   "liq0": 81900.25,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump": {
   "nom": "MOMMALIEN (solana)",
@@ -300,6 +284,72 @@
   "t0": 1797062304.3460395,
   "prix0": 0.0002918,
   "liq0": 47696.68,
+  "faits": []
+ },
+ "solana:DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump": {
+  "nom": "BOOM (solana)",
+  "chain": "solana",
+  "addr": "DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/je77npfap8qt3zb3nrkuiyhsulvfdw79teg7zkf5k1nw",
+  "t0": 1797119135.594566,
+  "prix0": 0.0001773,
+  "liq0": 26495.78,
+  "faits": []
+ },
+ "solana:GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump": {
+  "nom": "DECINTERN (solana)",
+  "chain": "solana",
+  "addr": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/hocmb7h7wzrwzrvlmsytap848rbpufsklrecnda3jred",
+  "t0": 1797119136.0083256,
+  "prix0": 0.0001095,
+  "liq0": 20244.7,
+  "faits": []
+ },
+ "solana:3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": {
+  "nom": "BEATCAT (solana)",
+  "chain": "solana",
+  "addr": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/aodhuwdx8suon4ujzltiwt6pwhwgkd2abmf2u2kkqcqq",
+  "t0": 1797119136.2924476,
+  "prix0": 0.0006296,
+  "liq0": 63696.96,
+  "faits": []
+ },
+ "solana:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": {
+  "nom": "CONCENTRIC (solana)",
+  "chain": "solana",
+  "addr": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/5ykgbzxj6pu3tvofxi4hvnfa8hnwkhq7rufqvsco5kh4",
+  "t0": 1797119136.6914017,
+  "prix0": 0.0002946,
+  "liq0": 37239.5,
+  "faits": []
+ },
+ "solana:FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump": {
+  "nom": "PUMPBEAT (solana)",
+  "chain": "solana",
+  "addr": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/65ckr8atvesgtzncwtqfyqwxo1k3njbq9k4k6kyhcbjw",
+  "t0": 1797119137.141672,
+  "prix0": 0.0001326,
+  "liq0": 23061.09,
+  "faits": []
+ },
+ "ethereum:0x32BD5bAE13951AC9A0ce5a292228aeC2879b8A49": {
+  "nom": "STATUS (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x32BD5bAE13951AC9A0ce5a292228aeC2879b8A49",
+  "note": 7,
+  "url": "https://dexscreener.com/ethereum/0x4327ca2098b9665d24067190e094c9c069481ce7dbe1a63bb7036cf76b3e4331",
+  "t0": 1797119137.5686944,
+  "prix0": 0.001017,
+  "liq0": 54110.59,
   "faits": []
  }
 }

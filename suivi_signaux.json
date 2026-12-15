@@ -1,82 +1,4 @@
 {
- "solana:ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump": {
-  "nom": "MOMMALIEN (solana)",
-  "chain": "solana",
-  "addr": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/53aqc6kctqqpgzd3ycmfddehokcw7xtubmjvtmx9mgcp",
-  "t0": 1797062301.3392985,
-  "prix0": 0.0001516,
-  "liq0": 24678.03,
-  "faits": [
-   24
-  ]
- },
- "solana:9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump": {
-  "nom": "CLAVICULAR (solana)",
-  "chain": "solana",
-  "addr": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/x3xwnbywbgypm5bzbuxizezxjptkmzzyqnkfooncats",
-  "t0": 1797062301.939266,
-  "prix0": 0.0001035,
-  "liq0": 38350.95,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x996AcCed85b1Fbf6d96524844D113E2dC3208b80": {
-  "nom": "CALYPSO (bsc)",
-  "chain": "bsc",
-  "addr": "0x996AcCed85b1Fbf6d96524844D113E2dC3208b80",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0x58bbb1ab2c9b6c4459a209336b4046ebb8e76d36",
-  "t0": 1797062302.5294871,
-  "prix0": 0.1272,
-  "liq0": 362157.21,
-  "faits": [
-   24
-  ]
- },
- "solana:DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7": {
-  "nom": "DUBS (solana)",
-  "chain": "solana",
-  "addr": "DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/gbu3mc71yb7uyagggo2shgvkmknx4zf7grn5bzeu1hfh",
-  "t0": 1797062302.923079,
-  "prix0": 0.001024,
-  "liq0": 48935.49,
-  "faits": [
-   24
-  ]
- },
- "solana:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": {
-  "nom": "BEAT (solana)",
-  "chain": "solana",
-  "addr": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/12y22nrwkkem7evms59xr8vfcbolu1aqspmtv77dqxv2",
-  "t0": 1797062303.4907045,
-  "prix0": 0.0006074,
-  "liq0": 61666.05,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x67B8CADfF32994ab5cC22B884a32bec874357777": {
-  "nom": "丁未 (bsc)",
-  "chain": "bsc",
-  "addr": "0x67B8CADfF32994ab5cC22B884a32bec874357777",
-  "note": 10,
-  "url": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
-  "t0": 1797062304.3460395,
-  "prix0": 0.0002918,
-  "liq0": 47696.68,
-  "faits": [
-   24
-  ]
- },
  "solana:DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump": {
   "nom": "BOOM (solana)",
   "chain": "solana",
@@ -216,7 +138,9 @@
   "t0": 1797215265.0516002,
   "prix0": 0.00039,
   "liq0": 40058.27,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
   "nom": "Snowloop (solana)",
@@ -227,7 +151,9 @@
   "t0": 1797215266.1918979,
   "prix0": 0.0007649,
   "liq0": 57942.0,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH": {
   "nom": "RUNEX (solana)",
@@ -238,7 +164,9 @@
   "t0": 1797215266.99375,
   "prix0": 7.179e-05,
   "liq0": 21700.89,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
   "nom": "SI-01 (solana)",
@@ -249,7 +177,9 @@
   "t0": 1797215267.4967258,
   "prix0": 0.0005829,
   "liq0": 50369.73,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0xbbC60Ad56664718BaC76727e7883ECb2Bf2f386D": {
   "nom": "WALK (ethereum)",
@@ -260,7 +190,9 @@
   "t0": 1797215268.128912,
   "prix0": 0.1042,
   "liq0": 29694.1,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": {
   "nom": "Vibed (solana)",
@@ -271,7 +203,9 @@
   "t0": 1797215268.690686,
   "prix0": 0.0001095,
   "liq0": 27851.72,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump": {
   "nom": "CALLING (solana)",
@@ -337,6 +271,28 @@
   "t0": 1797270763.504765,
   "prix0": 0.0001337,
   "liq0": 23577.83,
+  "faits": []
+ },
+ "bsc:0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777": {
+  "nom": "GOAT (bsc)",
+  "chain": "bsc",
+  "addr": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
+  "note": 5,
+  "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
+  "t0": 1797341837.8628066,
+  "prix0": 8.087e-05,
+  "liq0": 21749.03,
+  "faits": []
+ },
+ "solana:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": {
+  "nom": "BI (solana)",
+  "chain": "solana",
+  "addr": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+  "note": 10,
+  "url": "https://dexscreener.com/solana/chhqjakpgkg8qqe4grxrfqwc2jzu7kjh11grgau4wyn6",
+  "t0": 1797341838.8073847,
+  "prix0": 0.0001242,
+  "liq0": 44901.1,
   "faits": []
  }
 }

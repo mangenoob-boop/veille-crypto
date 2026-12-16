@@ -235,5 +235,49 @@
   "prix0": 0.000196,
   "liq0": 26467.17,
   "faits": []
+ },
+ "solana:H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": {
+  "nom": "stonks (solana)",
+  "chain": "solana",
+  "addr": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/gygn6gezsnupbxdjvyruy4jmmjclpmoi7b9upekmkeow",
+  "t0": 1797464150.0848596,
+  "prix0": 0.0003674,
+  "liq0": 39286.59,
+  "faits": []
+ },
+ "solana:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
+  "nom": "BROKBTC (solana)",
+  "chain": "solana",
+  "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/85eepg4cq2ocpyzo1ykwgxfuypnyadmvrwgeqmzbi5nc",
+  "t0": 1797464150.8156073,
+  "prix0": 0.000651,
+  "liq0": 51636.2,
+  "faits": []
+ },
+ "solana:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
+  "nom": "BrokAgenC (solana)",
+  "chain": "solana",
+  "addr": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/gug3mydhseltezkgklpl7ag37174ny51yfs2lgaehff3",
+  "t0": 1797464159.8155372,
+  "prix0": 0.0001555,
+  "liq0": 24692.86,
+  "faits": []
+ },
+ "base:0x5c7c9ce8415ab9f4d4cb1d5295d83d1c082129b5": {
+  "nom": "stonks (base)",
+  "chain": "base",
+  "addr": "0x5c7c9ce8415ab9f4d4cb1d5295d83d1c082129b5",
+  "note": 3,
+  "url": "https://dexscreener.com/base/0xa422c7a9b34662e4a5e462ec479c1c30113f5d619d47a3e401502d02b4d10d1a",
+  "t0": 1797464169.4643672,
+  "prix0": 8.82e-05,
+  "liq0": 26805.56,
+  "faits": []
  }
 }

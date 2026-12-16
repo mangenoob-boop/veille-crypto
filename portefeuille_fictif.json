@@ -1,5 +1,5 @@
 {
- "cash": 135297.08464500878,
+ "cash": 135277.08464500878,
  "depart": 100,
  "ouvertes": {
   "solana:42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": {
@@ -10,7 +10,7 @@
    "url": "https://dexscreener.com/solana/dmrqlfghg2vtdkz9qxbepp4fyrnu6jnbp4jpgjqhhunt",
    "chain": "solana",
    "addr": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump",
-   "valeur": 0.02943589743589744
+   "valeur": 0.028333333333333335
   },
   "solana:6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
    "nom": "Snowloop (solana)",
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/solana/9gvjrn9utq5qkqtwxiu5aimgp2v9mgbgodbnc7d8v3zx",
    "chain": "solana",
    "addr": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
-   "valeur": 0.01642044711727023
+   "valeur": 0.01601516538109557
   },
   "solana:BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
    "nom": "SI-01 (solana)",
@@ -30,7 +30,7 @@
    "url": "https://dexscreener.com/solana/4jzbs3pb4zcubtp43czbp6p1zf2cdowkk32ved83mjtf",
    "chain": "solana",
    "addr": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
-   "valeur": 0.023880597014925373
+   "valeur": 0.02405215302796363
   },
   "solana:F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump": {
    "nom": "CALLING (solana)",
@@ -40,7 +40,7 @@
    "url": "https://dexscreener.com/solana/3canqy5cr16ejeypopapzdl6xlkv3mkwerriw3exob3z",
    "chain": "solana",
    "addr": "F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump",
-   "valeur": 0.09852262234533701
+   "valeur": 0.09418282548476453
   },
   "solana:9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": {
    "nom": "WEIGHTS (solana)",
@@ -50,7 +50,7 @@
    "url": "https://dexscreener.com/solana/54nzyrgco2qrcmkxevmdenwprtpgftl1bn8xn532tcws",
    "chain": "solana",
    "addr": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-   "valeur": 4.7833474936278675
+   "valeur": 3.1117247238742567
   },
   "solana:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": {
    "nom": "TWENIGHT (solana)",
@@ -60,7 +60,7 @@
    "url": "https://dexscreener.com/solana/euc2qraj8pkqn1hobgrbkqfpznlq9ohujjveww1wrudp",
    "chain": "solana",
    "addr": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-   "valeur": 0.1075542258788332
+   "valeur": 0.10770381451009724
   },
   "solana:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": {
    "nom": "BI (solana)",
@@ -70,7 +70,7 @@
    "url": "https://dexscreener.com/solana/chhqjakpgkg8qqe4grxrfqwc2jzu7kjh11grgau4wyn6",
    "chain": "solana",
    "addr": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-   "valeur": 0.12020933977455714
+   "valeur": 0.12028985507246376
   },
   "solana:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
    "nom": "Achi (solana)",
@@ -80,7 +80,7 @@
    "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
    "chain": "solana",
    "addr": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "valeur": 12.414671421293937
+   "valeur": 7.972491085073868
   },
   "solana:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
    "nom": "QUOTA (solana)",
@@ -90,7 +90,27 @@
    "url": "https://dexscreener.com/solana/xpl9wddmf9gb8h94jphrjchhh1ljdkovbbeen9udkw7",
    "chain": "solana",
    "addr": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-   "valeur": 10.0
+   "valeur": 16.9234693877551
+  },
+  "solana:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
+   "nom": "BROKBTC (solana)",
+   "mise": 10,
+   "prix0": 0.000651,
+   "t0": 1797464150.8157206,
+   "url": "https://dexscreener.com/solana/85eepg4cq2ocpyzo1ykwgxfuypnyadmvrwgeqmzbi5nc",
+   "chain": "solana",
+   "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "valeur": 10.141321044546851
+  },
+  "solana:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
+   "nom": "BrokAgenC (solana)",
+   "mise": 10,
+   "prix0": 0.0001555,
+   "t0": 1797464159.8156097,
+   "url": "https://dexscreener.com/solana/gug3mydhseltezkgklpl7ag37174ny51yfs2lgaehff3",
+   "chain": "solana",
+   "addr": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+   "valeur": 9.742765273311896
   }
  },
  "fermees": 20,

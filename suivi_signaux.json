@@ -1,56 +1,4 @@
 {
- "solana:7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump": {
-  "nom": "zk256 (solana)",
-  "chain": "solana",
-  "addr": "7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump",
-  "note": 10,
-  "url": "https://dexscreener.com/solana/bbq6y8r1ss4wnbz3rfcbuno9fderq5lurpdraenr7pga",
-  "t0": 1797159858.4040253,
-  "prix0": 0.0001164,
-  "liq0": 32011.84,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x032D014B5F40599c58cFB40c6880b5e241699c5b": {
-  "nom": "XMAS Dog (bsc)",
-  "chain": "bsc",
-  "addr": "0x032D014B5F40599c58cFB40c6880b5e241699c5b",
-  "note": 10,
-  "url": "https://dexscreener.com/bsc/0xa084e71208143f7a372f3d7b56c17a5c750c4ae7",
-  "t0": 1797159858.7268035,
-  "prix0": 0.6413,
-  "liq0": 684114.72,
-  "faits": [
-   24
-  ]
- },
- "ethereum:0xe827820B59eFf3Ed1407887c90558B00C5ada9A6": {
-  "nom": "WARCAT (ethereum)",
-  "chain": "ethereum",
-  "addr": "0xe827820B59eFf3Ed1407887c90558B00C5ada9A6",
-  "note": 7,
-  "url": "https://dexscreener.com/ethereum/0x308251171fbc4f2ff1002de3fcdf0dc48b7357373ea765faa459872716fffe26",
-  "t0": 1797159859.0518687,
-  "prix0": 3.392e-05,
-  "liq0": 24380.16,
-  "faits": [
-   24
-  ]
- },
- "solana:3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump": {
-  "nom": "PULSE (solana)",
-  "chain": "solana",
-  "addr": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump",
-  "note": 9,
-  "url": "https://dexscreener.com/solana/27feghohz2sdefgk4ahewhxvguebdhjj64vfmgpdzuxh",
-  "t0": 1797159859.3521366,
-  "prix0": 0.0002037,
-  "liq0": 28775.02,
-  "faits": [
-   24
-  ]
- },
  "solana:42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": {
   "nom": "Dogeball (solana)",
   "chain": "solana",
@@ -216,7 +164,9 @@
   "t0": 1797341837.8628066,
   "prix0": 8.087e-05,
   "liq0": 21749.03,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": {
   "nom": "BI (solana)",
@@ -227,7 +177,9 @@
   "t0": 1797341838.8073847,
   "prix0": 0.0001242,
   "liq0": 44901.1,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump": {
   "nom": "SONNY (solana)",
@@ -260,6 +212,28 @@
   "t0": 1797403636.3013778,
   "prix0": 0.0001516,
   "liq0": 23993.96,
+  "faits": []
+ },
+ "ethereum:0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813": {
+  "nom": "KEEL (ethereum)",
+  "chain": "ethereum",
+  "addr": "0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813",
+  "note": 6,
+  "url": "https://dexscreener.com/ethereum/0x78aafee8edc0f4d8f38cab7264750a4f66870534b4345adddffaa83bef8716c0",
+  "t0": 1797442969.8121984,
+  "prix0": 0.008397,
+  "liq0": 34655.46,
+  "faits": []
+ },
+ "solana:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
+  "nom": "QUOTA (solana)",
+  "chain": "solana",
+  "addr": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/xpl9wddmf9gb8h94jphrjchhh1ljdkovbbeen9udkw7",
+  "t0": 1797442970.3201845,
+  "prix0": 0.000196,
+  "liq0": 26467.17,
   "faits": []
  }
 }

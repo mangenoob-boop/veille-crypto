@@ -306,5 +306,16 @@
   "prix0": 0.0001188,
   "liq0": 54905.52,
   "faits": []
+ },
+ "solana:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": {
+  "nom": "George (solana)",
+  "chain": "solana",
+  "addr": "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/4kpp17mfkhnyosv7r1d2lw76519k5zmzz2mdmfr3xcxm",
+  "t0": 1797526571.6695895,
+  "prix0": 0.0001456,
+  "liq0": 26154.62,
+  "faits": []
  }
 }

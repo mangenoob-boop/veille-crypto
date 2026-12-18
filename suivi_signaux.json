@@ -203,7 +203,9 @@
   "t0": 1797503582.54068,
   "prix0": 5.936e-05,
   "liq0": 20184.73,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": {
   "nom": "AI (solana)",
@@ -214,7 +216,9 @@
   "t0": 1797503583.0604415,
   "prix0": 0.0002134,
   "liq0": 29401.11,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": {
   "nom": "SI (solana)",
@@ -225,7 +229,9 @@
   "t0": 1797503583.2662644,
   "prix0": 0.0002416,
   "liq0": 31414.36,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp": {
   "nom": "401Krypto (solana)",
@@ -236,7 +242,9 @@
   "t0": 1797503584.1934288,
   "prix0": 0.000202,
   "liq0": 22892.51,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x752929d0cc3B4A8cE449D4d58372b616bF2AB936": {
   "nom": "ETHER (ethereum)",
@@ -247,7 +255,9 @@
   "t0": 1797503584.4923997,
   "prix0": 0.0001188,
   "liq0": 54905.52,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": {
   "nom": "George (solana)",

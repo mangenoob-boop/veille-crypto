@@ -99,7 +99,9 @@
   "t0": 1797464150.0848596,
   "prix0": 0.0003674,
   "liq0": 39286.59,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
   "nom": "BROKBTC (solana)",
@@ -110,7 +112,9 @@
   "t0": 1797464150.8156073,
   "prix0": 0.000651,
   "liq0": 51636.2,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
   "nom": "BrokAgenC (solana)",
@@ -121,7 +125,9 @@
   "t0": 1797464159.8155372,
   "prix0": 0.0001555,
   "liq0": 24692.86,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "base:0x5c7c9ce8415ab9f4d4cb1d5295d83d1c082129b5": {
   "nom": "stonks (base)",
@@ -132,7 +138,9 @@
   "t0": 1797464169.4643672,
   "prix0": 8.82e-05,
   "liq0": 26805.56,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": {
   "nom": "BI (solana)",
@@ -352,6 +360,17 @@
   "t0": 1797540878.0705779,
   "prix0": 0.000187,
   "liq0": 26696.25,
+  "faits": []
+ },
+ "solana:CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump": {
+  "nom": "Worgl (solana)",
+  "chain": "solana",
+  "addr": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
+  "note": 4,
+  "url": "https://dexscreener.com/solana/ckcgrrwtopcofbkcryshdg8mtimyef63xsdv2xntdc3s",
+  "t0": 1797552333.7961714,
+  "prix0": 0.0001019,
+  "liq0": 20453.5,
   "faits": []
  }
 }

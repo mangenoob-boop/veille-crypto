@@ -151,7 +151,9 @@
   "t0": 1797478377.549382,
   "prix0": 0.000158,
   "liq0": 35140.64,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x6E49083685d206357694Ac5536Ee814bd4292a68": {
   "nom": "PEPEMAS (ethereum)",
@@ -162,7 +164,9 @@
   "t0": 1797478378.0769758,
   "prix0": 0.0001245,
   "liq0": 23986.51,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x5c2Ca74e067f0e2b6249ba9c10B6020351CD7777": {
   "nom": "骑士小猫 (bsc)",
@@ -173,7 +177,9 @@
   "t0": 1797478378.3975608,
   "prix0": 0.0003359,
   "liq0": 44010.13,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
   "nom": "ASSTRA (solana)",
@@ -184,7 +190,9 @@
   "t0": 1797478378.8395853,
   "prix0": 0.0006314,
   "liq0": 88556.91,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": {
   "nom": "ORDOK (solana)",
@@ -371,6 +379,39 @@
   "t0": 1797552333.7961714,
   "prix0": 0.0001019,
   "liq0": 20453.5,
+  "faits": []
+ },
+ "solana:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
+  "nom": "ARUNIKA (solana)",
+  "chain": "solana",
+  "addr": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/as6mjh7jt89yslybbsrqyrj4yb9lmbv58jykmqnn68kc",
+  "t0": 1797570804.5961664,
+  "prix0": 0.0002211,
+  "liq0": 29348.69,
+  "faits": []
+ },
+ "solana:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": {
+  "nom": "SINGULARITY (solana)",
+  "chain": "solana",
+  "addr": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/2okmxzzwneyvm9pj7hkzvctphtuktkp9pvmgvvqzaaf9",
+  "t0": 1797570805.265071,
+  "prix0": 0.0001142,
+  "liq0": 20991.63,
+  "faits": []
+ },
+ "solana:7dwFukgTNkdTdyNsKmQk6takZnccKfPGpGag72BbhqiZ": {
+  "nom": "JENSEN (solana)",
+  "chain": "solana",
+  "addr": "7dwFukgTNkdTdyNsKmQk6takZnccKfPGpGag72BbhqiZ",
+  "note": 2,
+  "url": "https://dexscreener.com/solana/eok1tmqaun9ux3u9vqx3ztlasvwyziwhy7vv1raqcby",
+  "t0": 1797570806.2486882,
+  "prix0": 1.113e-05,
+  "liq0": 22221.62,
   "faits": []
  }
 }

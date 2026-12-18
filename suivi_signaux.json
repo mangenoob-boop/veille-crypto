@@ -1,30 +1,4 @@
 {
- "bsc:0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777": {
-  "nom": "GOAT (bsc)",
-  "chain": "bsc",
-  "addr": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
-  "note": 5,
-  "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-  "t0": 1797341837.8628066,
-  "prix0": 8.087e-05,
-  "liq0": 21749.03,
-  "faits": [
-   24
-  ]
- },
- "solana:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": {
-  "nom": "BI (solana)",
-  "chain": "solana",
-  "addr": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-  "note": 10,
-  "url": "https://dexscreener.com/solana/chhqjakpgkg8qqe4grxrfqwc2jzu7kjh11grgau4wyn6",
-  "t0": 1797341838.8073847,
-  "prix0": 0.0001242,
-  "liq0": 44901.1,
-  "faits": [
-   24
-  ]
- },
  "solana:5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump": {
   "nom": "SONNY (solana)",
   "chain": "solana",

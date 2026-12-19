@@ -142,3 +142,4 @@ Actus fortes :
 2026-12-17 00:37:05  ntfy ÉCHEC après 3 essais : HTTP Error 429: Too Many Requests
 2026-12-17 00:37:15  ntfy ÉCHEC après 3 essais : HTTP Error 429: Too Many Requests
 2026-12-17 00:37:24  ntfy ÉCHEC après 3 essais : HTTP Error 429: Too Many Requests
+2026-12-19 16:37:08  Flux indisponible (https://decrypt.co/feed) : The read operation timed out

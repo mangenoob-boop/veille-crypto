@@ -542,5 +542,27 @@
   "prix0": 0.0002039,
   "liq0": 30590.24,
   "faits": []
+ },
+ "ethereum:0x04f2E9770E5e314CF7dC8847fABc0A984082e303": {
+  "nom": "FLOKIUS (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x04f2E9770E5e314CF7dC8847fABc0A984082e303",
+  "note": 8,
+  "url": "https://dexscreener.com/ethereum/0x1410980c1e86a01ed0c7cf74378584db9e38fc76",
+  "t0": 1797694606.550737,
+  "prix0": 0.0002727,
+  "liq0": 37446.63,
+  "faits": []
+ },
+ "solana:8yr5GZSwEhmPBCRxPig6gkN5w3EoqGf9TdwWTA7UAauc": {
+  "nom": "SPEED (solana)",
+  "chain": "solana",
+  "addr": "8yr5GZSwEhmPBCRxPig6gkN5w3EoqGf9TdwWTA7UAauc",
+  "note": 2,
+  "url": "https://dexscreener.com/solana/8tq2g8vnz6h8hfgaibcn5ztmvs2l6gdebn2n71bka7dv",
+  "t0": 1797694607.3356533,
+  "prix0": 0.0004001,
+  "liq0": 80010.25,
+  "faits": []
  }
 }

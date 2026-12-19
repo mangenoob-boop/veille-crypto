@@ -10,7 +10,7 @@
    "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
    "chain": "solana",
    "addr": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "valeur": 6.653082017320429
+   "valeur": 9.485481406011207
   },
   "solana:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
    "nom": "QUOTA (solana)",
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/solana/xpl9wddmf9gb8h94jphrjchhh1ljdkovbbeen9udkw7",
    "chain": "solana",
    "addr": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-   "valeur": 32.91836734693877
+   "valeur": 23.948979591836736
   },
   "solana:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
    "nom": "BROKBTC (solana)",
@@ -30,7 +30,7 @@
    "url": "https://dexscreener.com/solana/85eepg4cq2ocpyzo1ykwgxfuypnyadmvrwgeqmzbi5nc",
    "chain": "solana",
    "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-   "valeur": 0.021720430107526882
+   "valeur": 0.02270353302611367
   },
   "solana:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": {
    "nom": "BI (solana)",
@@ -50,7 +50,7 @@
    "url": "https://dexscreener.com/bsc/0x35043cc770bf19d3b36be96d5258f06059cdb7c1",
    "chain": "bsc",
    "addr": "0x5c2Ca74e067f0e2b6249ba9c10B6020351CD7777",
-   "valeur": 1.2036320333432569
+   "valeur": 1.180113128907413
   },
   "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
    "nom": "ASSTRA (solana)",
@@ -60,7 +60,7 @@
    "url": "https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
    "chain": "solana",
    "addr": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-   "valeur": 0.029806778587266394
+   "valeur": 0.029505859993664875
   },
   "solana:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": {
    "nom": "SI (solana)",
@@ -80,7 +80,7 @@
    "url": "https://dexscreener.com/solana/gi33yfrdcqzgcttomtevmwyynpded5komx5fejad4bwd",
    "chain": "solana",
    "addr": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
-   "valeur": 0.04912510936132984
+   "valeur": 0.048862642169728784
   },
   "solana:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
    "nom": "ARUNIKA (solana)",
@@ -90,7 +90,7 @@
    "url": "https://dexscreener.com/solana/as6mjh7jt89yslybbsrqyrj4yb9lmbv58jykmqnn68kc",
    "chain": "solana",
    "addr": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
-   "valeur": 1.6101311623699681
+   "valeur": 1.5884215287200363
   },
   "solana:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": {
    "nom": "PQCA (solana)",
@@ -100,7 +100,7 @@
    "url": "https://dexscreener.com/solana/bknv5dqtqoxhizrczyikybpwy21juzw2jetrlq6wfpdb",
    "chain": "solana",
    "addr": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
-   "valeur": 10.0
+   "valeur": 0.03913793103448276
   }
  },
  "fermees": 29,

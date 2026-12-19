@@ -485,5 +485,16 @@
   "prix0": 0.02499,
   "liq0": 22500.0,
   "faits": []
+ },
+ "solana:8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV": {
+  "nom": "SAFEMARS (solana)",
+  "chain": "solana",
+  "addr": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
+  "note": 3,
+  "url": "https://dexscreener.com/solana/9imufe3g3ayglakyykeylxjlpssprl9wd9f46a9xkmeu",
+  "t0": 1797638504.551107,
+  "prix0": 0.0002281,
+  "liq0": 30262.89,
+  "faits": []
  }
 }

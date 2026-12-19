@@ -1,30 +1,4 @@
 {
- "ethereum:0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813": {
-  "nom": "KEEL (ethereum)",
-  "chain": "ethereum",
-  "addr": "0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813",
-  "note": 6,
-  "url": "https://dexscreener.com/ethereum/0x78aafee8edc0f4d8f38cab7264750a4f66870534b4345adddffaa83bef8716c0",
-  "t0": 1797442969.8121984,
-  "prix0": 0.008397,
-  "liq0": 34655.46,
-  "faits": [
-   24
-  ]
- },
- "solana:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
-  "nom": "QUOTA (solana)",
-  "chain": "solana",
-  "addr": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/xpl9wddmf9gb8h94jphrjchhh1ljdkovbbeen9udkw7",
-  "t0": 1797442970.3201845,
-  "prix0": 0.000196,
-  "liq0": 26467.17,
-  "faits": [
-   24
-  ]
- },
  "solana:H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": {
   "nom": "stonks (solana)",
   "chain": "solana",
@@ -563,6 +537,17 @@
   "t0": 1797694607.3356533,
   "prix0": 0.0004001,
   "liq0": 80010.25,
+  "faits": []
+ },
+ "bsc:0x6F984066609066E1618bd5f65d33f036F6817777": {
+  "nom": "善绵绵 (bsc)",
+  "chain": "bsc",
+  "addr": "0x6F984066609066E1618bd5f65d33f036F6817777",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0xaaa0dd6600275f3677e605265e6b1946a94a3132",
+  "t0": 1797707866.9514215,
+  "prix0": 0.0001127,
+  "liq0": 67601.53,
   "faits": []
  }
 }

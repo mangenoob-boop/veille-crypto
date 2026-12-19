@@ -385,7 +385,9 @@
   "t0": 1797552333.7961714,
   "prix0": 0.0001019,
   "liq0": 20453.5,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
   "nom": "ARUNIKA (solana)",
@@ -495,6 +497,61 @@
   "t0": 1797638504.551107,
   "prix0": 0.0002281,
   "liq0": 30262.89,
+  "faits": []
+ },
+ "solana:EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": {
+  "nom": "Santa (solana)",
+  "chain": "solana",
+  "addr": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/azqvhqnywughxtsgbueptztnctq3q8ftwnmffwrcu6od",
+  "t0": 1797656599.38866,
+  "prix0": 0.0002097,
+  "liq0": 30898.01,
+  "faits": []
+ },
+ "base:0x0996634bd08724acd121275cb518dc2923f68ae6": {
+  "nom": "EVALBM (base)",
+  "chain": "base",
+  "addr": "0x0996634bd08724acd121275cb518dc2923f68ae6",
+  "note": 7,
+  "url": "https://dexscreener.com/base/0x4c3cbca6e42fb9be9b8885099cdf03c78faab5d8",
+  "t0": 1797656599.6397734,
+  "prix0": 22.25,
+  "liq0": 100222.05,
+  "faits": []
+ },
+ "solana:CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": {
+  "nom": "CLAVICULAR (solana)",
+  "chain": "solana",
+  "addr": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/fbms8rdyymzjrkeb43d6d7bzpfnkkfz5qpvgxhlk4g7t",
+  "t0": 1797656600.024369,
+  "prix0": 0.0002668,
+  "liq0": 46744.84,
+  "faits": []
+ },
+ "solana:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
+  "nom": "BAWK (solana)",
+  "chain": "solana",
+  "addr": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/6w2rcgghgs9xdfp6p3uwcjk2q5zvceysvjj8kq9keei2",
+  "t0": 1797656600.5000942,
+  "prix0": 0.0002018,
+  "liq0": 30557.84,
+  "faits": []
+ },
+ "solana:8hnpcUwPtmB9Htc2ChAcR6zewkgiJXnUQQj546vEbonk": {
+  "nom": "Euchim (solana)",
+  "chain": "solana",
+  "addr": "8hnpcUwPtmB9Htc2ChAcR6zewkgiJXnUQQj546vEbonk",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/amzgykcbc7um3rgw5yktqpdb9arfmefxabnejtq5yxsf",
+  "t0": 1797656600.8670259,
+  "prix0": 0.08917,
+  "liq0": 83343.34,
   "faits": []
  }
 }

@@ -1,69 +1,4 @@
 {
- "solana:38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": {
-  "nom": "ORDOK (solana)",
-  "chain": "solana",
-  "addr": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/38kureir4ui8nnxpsh87bczkwq9nzdbr7gcqktatpxvu",
-  "t0": 1797503582.54068,
-  "prix0": 5.936e-05,
-  "liq0": 20184.73,
-  "faits": [
-   24
-  ]
- },
- "solana:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": {
-  "nom": "AI (solana)",
-  "chain": "solana",
-  "addr": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/a9p2pkmehmbszksjzrvwffxtwtukjmxsvtowzzxmdpoh",
-  "t0": 1797503583.0604415,
-  "prix0": 0.0002134,
-  "liq0": 29401.11,
-  "faits": [
-   24
-  ]
- },
- "solana:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": {
-  "nom": "SI (solana)",
-  "chain": "solana",
-  "addr": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/ebyyts5l9rh4nfyrawjnxcucwbdfzdkngusrdxvmwyx8",
-  "t0": 1797503583.2662644,
-  "prix0": 0.0002416,
-  "liq0": 31414.36,
-  "faits": [
-   24
-  ]
- },
- "solana:4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp": {
-  "nom": "401Krypto (solana)",
-  "chain": "solana",
-  "addr": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/4pcfh4debbcb14k6roqx54mxvad1czrmpwdkvnnbgdtp",
-  "t0": 1797503584.1934288,
-  "prix0": 0.000202,
-  "liq0": 22892.51,
-  "faits": [
-   24
-  ]
- },
- "ethereum:0x752929d0cc3B4A8cE449D4d58372b616bF2AB936": {
-  "nom": "ETHER (ethereum)",
-  "chain": "ethereum",
-  "addr": "0x752929d0cc3B4A8cE449D4d58372b616bF2AB936",
-  "note": 5,
-  "url": "https://dexscreener.com/ethereum/0x146efaf1c8c824227c45a58bb9b609774f33e88db6a6de6f3eba712dd6e15de3",
-  "t0": 1797503584.4923997,
-  "prix0": 0.0001188,
-  "liq0": 54905.52,
-  "faits": [
-   24
-  ]
- },
  "solana:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": {
   "nom": "George (solana)",
   "chain": "solana",
@@ -424,7 +359,9 @@
   "t0": 1797677046.8109136,
   "prix0": 0.0002853,
   "liq0": 34894.94,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump": {
   "nom": "CLAV (solana)",
@@ -435,7 +372,9 @@
   "t0": 1797677047.3720284,
   "prix0": 0.0002039,
   "liq0": 30590.24,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x04f2E9770E5e314CF7dC8847fABc0A984082e303": {
   "nom": "FLOKIUS (ethereum)",
@@ -633,6 +572,17 @@
   "t0": 1797749253.5813818,
   "prix0": 6.562e-05,
   "liq0": 20670.17,
+  "faits": []
+ },
+ "bsc:0xD240Cc6AfA9409DDbb700c8f2834473977EB6666": {
+  "nom": "祥绵绵 (bsc)",
+  "chain": "bsc",
+  "addr": "0xD240Cc6AfA9409DDbb700c8f2834473977EB6666",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0xdf11d86850bb3e3b578b2996b536c196a685df7f",
+  "t0": 1797771535.2294018,
+  "prix0": 3.42e-05,
+  "liq0": 21644.35,
   "faits": []
  }
 }

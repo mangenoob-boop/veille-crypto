@@ -398,7 +398,9 @@
   "t0": 1797707866.9514215,
   "prix0": 0.0001127,
   "liq0": 67601.53,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump": {
   "nom": "WAGMI (solana)",
@@ -640,6 +642,50 @@
   "t0": 1797788301.722928,
   "prix0": 8.468e-05,
   "liq0": 22219.96,
+  "faits": []
+ },
+ "bsc:0xEfd66675c3966b14534ad4608F14971a817D7777": {
+  "nom": "币安不打羊 (bsc)",
+  "chain": "bsc",
+  "addr": "0xEfd66675c3966b14534ad4608F14971a817D7777",
+  "note": 6,
+  "url": "https://dexscreener.com/bsc/0x4ca12fe83b1e987d0612ae67f9681a1ac7f5b903",
+  "t0": 1797799470.6495109,
+  "prix0": 0.0001417,
+  "liq0": 76102.27,
+  "faits": []
+ },
+ "ethereum:0xbAa251C16F914c617D3dF19387C50d1CDf8650cb": {
+  "nom": "PEPEMAS (ethereum)",
+  "chain": "ethereum",
+  "addr": "0xbAa251C16F914c617D3dF19387C50d1CDf8650cb",
+  "note": 6,
+  "url": "https://dexscreener.com/ethereum/0x866201814b0f3b4af9862a0d32a11f131d1b2100",
+  "t0": 1797799471.1363301,
+  "prix0": 0.0002139,
+  "liq0": 34546.59,
+  "faits": []
+ },
+ "ethereum:0x17E0b2408bF59977DD27ea5E7Dcd26d5DdB42Ef8": {
+  "nom": "MINIMUS (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x17E0b2408bF59977DD27ea5E7Dcd26d5DdB42Ef8",
+  "note": 6,
+  "url": "https://dexscreener.com/ethereum/0x9e2d87c88e1442b3386aeb8f1e5d1a26f5fca688",
+  "t0": 1797799471.6785572,
+  "prix0": 0.0001271,
+  "liq0": 25542.61,
+  "faits": []
+ },
+ "solana:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": {
+  "nom": "FROGBOY (solana)",
+  "chain": "solana",
+  "addr": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/f7pzfptwlzrih98suhos1bdlqdudjbonob5wfhpf2r6n",
+  "t0": 1797799472.1477919,
+  "prix0": 0.0004169,
+  "liq0": 45572.24,
   "faits": []
  }
 }

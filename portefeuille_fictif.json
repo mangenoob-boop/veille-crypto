@@ -1,17 +1,7 @@
 {
- "cash": 135137.69798143918,
+ "cash": 135127.7705277983,
  "depart": 100,
  "ouvertes": {
-  "solana:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
-   "nom": "ARUNIKA (solana)",
-   "mise": 10,
-   "prix0": 0.0002211,
-   "t0": 1797570804.5962632,
-   "url": "https://dexscreener.com/solana/as6mjh7jt89yslybbsrqyrj4yb9lmbv58jykmqnn68kc",
-   "chain": "solana",
-   "addr": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
-   "valeur": 0.10985979194934417
-  },
   "solana:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": {
    "nom": "PQCA (solana)",
    "mise": 10,
@@ -30,7 +20,7 @@
    "url": "https://dexscreener.com/solana/fbms8rdyymzjrkeb43d6d7bzpfnkkfz5qpvgxhlk4g7t",
    "chain": "solana",
    "addr": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
-   "valeur": 0.04422788605697152
+   "valeur": 0.043253373313343335
   },
   "ethereum:0x04f2E9770E5e314CF7dC8847fABc0A984082e303": {
    "nom": "FLOKIUS (ethereum)",
@@ -50,7 +40,7 @@
    "url": "https://dexscreener.com/solana/hpmhfdxqht8ceji6rgumbbzb9w97ndzzusrbijcz6tn9",
    "chain": "solana",
    "addr": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
-   "valeur": 0.012234255916566386
+   "valeur": 0.011301644604893702
   },
   "solana:EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump": {
    "nom": "SANTANA (solana)",
@@ -60,7 +50,7 @@
    "url": "https://dexscreener.com/solana/dqxeds7yfclygblrmyygm3phlfb3r31ouc98rpalu27f",
    "chain": "solana",
    "addr": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-   "valeur": 0.09795127353266887
+   "valeur": 0.09545957918050942
   },
   "solana:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": {
    "nom": "OSTR (solana)",
@@ -70,7 +60,7 @@
    "url": "https://dexscreener.com/solana/3jkmvlkymeapxb6gs1ud5vuik3ci7pvsz5ke8zvpfsjc",
    "chain": "solana",
    "addr": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "valeur": 4.298053527980535
+   "valeur": 4.693430656934306
   },
   "solana:EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump": {
    "nom": "DECLAUDE (solana)",
@@ -90,7 +80,7 @@
    "url": "https://dexscreener.com/solana/babcne15jw3yhbn9fhanc3pbi88r73n29bvz7pcpn98u",
    "chain": "solana",
    "addr": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
-   "valeur": 1.367007672634271
+   "valeur": 1.1002237851662404
   },
   "base:0xB2000000000000000000004142e2a7F3734B2487": {
    "nom": "CODE (base)",
@@ -100,7 +90,7 @@
    "url": "https://dexscreener.com/base/0x3a47ab6796acb726f4e5993fa086312a33de419b8d4d65794e14c65696652218",
    "chain": "base",
    "addr": "0xB2000000000000000000004142e2a7F3734B2487",
-   "valeur": 2.1649145860709593
+   "valeur": 4.502299605781866
   },
   "ethereum:0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C": {
    "nom": "PEPEMAS (ethereum)",
@@ -110,7 +100,7 @@
    "url": "https://dexscreener.com/ethereum/0x88834e664c54af758d0c833a89158836789ccc79",
    "chain": "ethereum",
    "addr": "0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C",
-   "valeur": 0.12035742035742035
+   "valeur": 0.1198135198135198
   },
   "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": {
    "nom": "Dariowa (solana)",
@@ -120,9 +110,19 @@
    "url": "https://dexscreener.com/solana/9z7iu2bbjknrlflwdcwtnhl2thzfwi2yapbmtyywr1m6",
    "chain": "solana",
    "addr": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-   "valeur": 15.615176151761517
+   "valeur": 0.07121951219512195
+  },
+  "solana:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": {
+   "nom": "SPEPE (solana)",
+   "mise": 10,
+   "prix0": 0.001006,
+   "t0": 1797850920.647299,
+   "url": "https://dexscreener.com/solana/8nn5gztdtkvkqjpaupa6m1qso561ir1perkye9guxtbv",
+   "chain": "solana",
+   "addr": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+   "valeur": 10.0
   }
  },
- "fermees": 37,
+ "fermees": 38,
  "debut": "07/12/2026"
 }

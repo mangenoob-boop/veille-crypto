@@ -424,7 +424,9 @@
   "t0": 1797771535.2294018,
   "prix0": 3.42e-05,
   "liq0": 21644.35,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C": {
   "nom": "PEPEMAS (ethereum)",
@@ -435,7 +437,9 @@
   "t0": 1797788298.911675,
   "prix0": 0.0001287,
   "liq0": 26514.9,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden": {
   "nom": "AIDEN (solana)",
@@ -446,7 +450,9 @@
   "t0": 1797788299.5639074,
   "prix0": 5.764e-05,
   "liq0": 20441.17,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x583Ad04E43d15423b7CD5b9c4816c68677807777": {
   "nom": "ZC (bsc)",
@@ -457,7 +463,9 @@
   "t0": 1797788300.0262065,
   "prix0": 7.403e-05,
   "liq0": 21119.45,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": {
   "nom": "RUNES (solana)",
@@ -468,7 +476,9 @@
   "t0": 1797788300.5195184,
   "prix0": 7.021e-05,
   "liq0": 21547.9,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": {
   "nom": "SANTAMOUSE (solana)",
@@ -479,7 +489,9 @@
   "t0": 1797788301.0802546,
   "prix0": 0.0001954,
   "liq0": 29542.56,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x9a1e4259b85543Ee398Ffa7356F891b040f093dD": {
   "nom": "MEMEX (ethereum)",
@@ -490,7 +502,9 @@
   "t0": 1797788301.722928,
   "prix0": 8.468e-05,
   "liq0": 22219.96,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0xEfd66675c3966b14534ad4608F14971a817D7777": {
   "nom": "币安不打羊 (bsc)",
@@ -644,6 +658,61 @@
   "t0": 1797850920.647171,
   "prix0": 0.001006,
   "liq0": 66963.52,
+  "faits": []
+ },
+ "solana:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": {
+  "nom": "CC (solana)",
+  "chain": "solana",
+  "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/dqntzfy8dbcdkxyt9ql1bbomefx1dkbgg7d63hugzh1r",
+  "t0": 1797883980.47376,
+  "prix0": 0.0003242,
+  "liq0": 36306.32,
+  "faits": []
+ },
+ "bsc:0x6037f006EF0e45029844561874784D08fF557777": {
+  "nom": "建 (bsc)",
+  "chain": "bsc",
+  "addr": "0x6037f006EF0e45029844561874784D08fF557777",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0x5ee33c534c5f5e09f5f6dba591adb1aa02c53125",
+  "t0": 1797883981.1397052,
+  "prix0": 0.0002767,
+  "liq0": 106074.25,
+  "faits": []
+ },
+ "solana:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": {
+  "nom": "Cheesemas (solana)",
+  "chain": "solana",
+  "addr": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/as8duz7azjg3jtkzradlxmudrwchcex2ynsawvz59xkp",
+  "t0": 1797883981.6603355,
+  "prix0": 0.0002335,
+  "liq0": 30370.03,
+  "faits": []
+ },
+ "ethereum:0x671A05FC004e7c334D80a33CB3B9B63480e1C8Ee": {
+  "nom": "SCRIBY (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x671A05FC004e7c334D80a33CB3B9B63480e1C8Ee",
+  "note": 7,
+  "url": "https://dexscreener.com/ethereum/0xf3aba412c25207504a9b723c57ef165799783f27072b23ec56038ab184b29741",
+  "t0": 1797883982.7688162,
+  "prix0": 6.458e-05,
+  "liq0": 28247.67,
+  "faits": []
+ },
+ "solana:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": {
+  "nom": "mental (solana)",
+  "chain": "solana",
+  "addr": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/2yjwss82fdynm4mqldmngy5glecmjzlkyoope3z456yc",
+  "t0": 1797883983.4249537,
+  "prix0": 0.0001516,
+  "liq0": 24259.93,
   "faits": []
  }
 }

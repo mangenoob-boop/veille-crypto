@@ -40,7 +40,7 @@
    "url": "https://dexscreener.com/ethereum/0x1410980c1e86a01ed0c7cf74378584db9e38fc76",
    "chain": "ethereum",
    "addr": "0x04f2E9770E5e314CF7dC8847fABc0A984082e303",
-   "valeur": 0.057462412907957464
+   "valeur": 0.05588558855885588
   },
   "solana:5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "nom": "WAVE (solana)",
@@ -70,7 +70,7 @@
    "url": "https://dexscreener.com/solana/3jkmvlkymeapxb6gs1ud5vuik3ci7pvsz5ke8zvpfsjc",
    "chain": "solana",
    "addr": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "valeur": 5.495742092457421
+   "valeur": 4.298053527980535
   },
   "solana:EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump": {
    "nom": "DECLAUDE (solana)",
@@ -80,7 +80,7 @@
    "url": "https://dexscreener.com/solana/bgipfw4n815gdypqr8rcrtavs9tnajcdn6paqaqbvgdw",
    "chain": "solana",
    "addr": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-   "valeur": 0.042084327764518696
+   "valeur": 0.03969769291964996
   },
   "solana:6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": {
    "nom": "LOLCOIN (solana)",
@@ -90,7 +90,7 @@
    "url": "https://dexscreener.com/solana/babcne15jw3yhbn9fhanc3pbi88r73n29bvz7pcpn98u",
    "chain": "solana",
    "addr": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
-   "valeur": 1.8350383631713556
+   "valeur": 1.367007672634271
   },
   "base:0xB2000000000000000000004142e2a7F3734B2487": {
    "nom": "CODE (base)",
@@ -100,7 +100,7 @@
    "url": "https://dexscreener.com/base/0x3a47ab6796acb726f4e5993fa086312a33de419b8d4d65794e14c65696652218",
    "chain": "base",
    "addr": "0xB2000000000000000000004142e2a7F3734B2487",
-   "valeur": 4.2509855453350855
+   "valeur": 2.1649145860709593
   },
   "ethereum:0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C": {
    "nom": "PEPEMAS (ethereum)",
@@ -110,7 +110,7 @@
    "url": "https://dexscreener.com/ethereum/0x88834e664c54af758d0c833a89158836789ccc79",
    "chain": "ethereum",
    "addr": "0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C",
-   "valeur": 0.12299922299922299
+   "valeur": 0.12035742035742035
   },
   "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": {
    "nom": "Dariowa (solana)",
@@ -120,7 +120,7 @@
    "url": "https://dexscreener.com/solana/9z7iu2bbjknrlflwdcwtnhl2thzfwi2yapbmtyywr1m6",
    "chain": "solana",
    "addr": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-   "valeur": 10.0
+   "valeur": 15.615176151761517
   }
  },
  "fermees": 37,

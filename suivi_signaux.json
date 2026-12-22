@@ -1,69 +1,4 @@
 {
- "solana:EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": {
-  "nom": "Santa (solana)",
-  "chain": "solana",
-  "addr": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/azqvhqnywughxtsgbueptztnctq3q8ftwnmffwrcu6od",
-  "t0": 1797656599.38866,
-  "prix0": 0.0002097,
-  "liq0": 30898.01,
-  "faits": [
-   24
-  ]
- },
- "base:0x0996634bd08724acd121275cb518dc2923f68ae6": {
-  "nom": "EVALBM (base)",
-  "chain": "base",
-  "addr": "0x0996634bd08724acd121275cb518dc2923f68ae6",
-  "note": 7,
-  "url": "https://dexscreener.com/base/0x4c3cbca6e42fb9be9b8885099cdf03c78faab5d8",
-  "t0": 1797656599.6397734,
-  "prix0": 22.25,
-  "liq0": 100222.05,
-  "faits": [
-   24
-  ]
- },
- "solana:CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": {
-  "nom": "CLAVICULAR (solana)",
-  "chain": "solana",
-  "addr": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/fbms8rdyymzjrkeb43d6d7bzpfnkkfz5qpvgxhlk4g7t",
-  "t0": 1797656600.024369,
-  "prix0": 0.0002668,
-  "liq0": 46744.84,
-  "faits": [
-   24
-  ]
- },
- "solana:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
-  "nom": "BAWK (solana)",
-  "chain": "solana",
-  "addr": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/6w2rcgghgs9xdfp6p3uwcjk2q5zvceysvjj8kq9keei2",
-  "t0": 1797656600.5000942,
-  "prix0": 0.0002018,
-  "liq0": 30557.84,
-  "faits": [
-   24
-  ]
- },
- "solana:8hnpcUwPtmB9Htc2ChAcR6zewkgiJXnUQQj546vEbonk": {
-  "nom": "Euchim (solana)",
-  "chain": "solana",
-  "addr": "8hnpcUwPtmB9Htc2ChAcR6zewkgiJXnUQQj546vEbonk",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/amzgykcbc7um3rgw5yktqpdb9arfmefxabnejtq5yxsf",
-  "t0": 1797656600.8670259,
-  "prix0": 0.08917,
-  "liq0": 83343.34,
-  "faits": [
-   24
-  ]
- },
  "solana:GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": {
   "nom": "SANTAMUS (solana)",
   "chain": "solana",
@@ -554,7 +489,9 @@
   "t0": 1797823683.9129584,
   "prix0": 0.0001961,
   "liq0": 27540.41,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "base:0xc1432f67b14920cb324b6658b3d22994509de50b": {
   "nom": "DAUGHTER (base)",
@@ -565,7 +502,9 @@
   "t0": 1797823685.3575668,
   "prix0": 0.0001,
   "liq0": 30138.3,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
   "nom": "MIRIN (solana)",
@@ -697,6 +636,39 @@
   "t0": 1797905376.999873,
   "prix0": 9.231e-11,
   "liq0": 26115.67,
+  "faits": []
+ },
+ "bsc:0x64bDe7A0900e479a84358ba0D687EbFb91060EEc": {
+  "nom": "UPDOG (bsc)",
+  "chain": "bsc",
+  "addr": "0x64bDe7A0900e479a84358ba0D687EbFb91060EEc",
+  "note": 8,
+  "url": "https://dexscreener.com/bsc/0xcc51420cb6a6ecf6ffb147499cf7a2118d1b2793",
+  "t0": 1797929398.16328,
+  "prix0": 0.159,
+  "liq0": 408793.22,
+  "faits": []
+ },
+ "solana:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": {
+  "nom": "Light (solana)",
+  "chain": "solana",
+  "addr": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/bj2ofzarimjcqxo932v8b2fmhutjnbdqvwdp1vph3c2u",
+  "t0": 1797929398.5875638,
+  "prix0": 0.0001852,
+  "liq0": 27881.79,
+  "faits": []
+ },
+ "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
+  "nom": "SPILLY (solana)",
+  "chain": "solana",
+  "addr": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/cpwrwknno29u5gcurn56yroo9fbvuepytls9acfpejfo",
+  "t0": 1797929399.3246932,
+  "prix0": 0.0009264,
+  "liq0": 62695.07,
   "faits": []
  }
 }

@@ -1,17 +1,7 @@
 {
- "cash": 135097.7705277983,
+ "cash": 135087.80897607416,
  "depart": 100,
  "ouvertes": {
-  "solana:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": {
-   "nom": "PQCA (solana)",
-   "mise": 10,
-   "prix0": 0.00029,
-   "t0": 1797627292.0382643,
-   "url": "https://dexscreener.com/solana/bknv5dqtqoxhizrczyikybpwy21juzw2jetrlq6wfpdb",
-   "chain": "solana",
-   "addr": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
-   "valeur": 0.03844827586206896
-  },
   "solana:CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": {
    "nom": "CLAVICULAR (solana)",
    "mise": 10,
@@ -22,16 +12,6 @@
    "addr": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
    "valeur": 0.043253373313343335
   },
-  "ethereum:0x04f2E9770E5e314CF7dC8847fABc0A984082e303": {
-   "nom": "FLOKIUS (ethereum)",
-   "mise": 10,
-   "prix0": 0.0002727,
-   "t0": 1797694606.5508275,
-   "url": "https://dexscreener.com/ethereum/0x1410980c1e86a01ed0c7cf74378584db9e38fc76",
-   "chain": "ethereum",
-   "addr": "0x04f2E9770E5e314CF7dC8847fABc0A984082e303",
-   "valeur": 0.05588558855885588
-  },
   "solana:5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "nom": "WAVE (solana)",
    "mise": 10,
@@ -40,7 +20,7 @@
    "url": "https://dexscreener.com/solana/hpmhfdxqht8ceji6rgumbbzb9w97ndzzusrbijcz6tn9",
    "chain": "solana",
    "addr": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
-   "valeur": 0.011301644604893702
+   "valeur": 0.01120136381869234
   },
   "solana:EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump": {
    "nom": "SANTANA (solana)",
@@ -60,17 +40,7 @@
    "url": "https://dexscreener.com/solana/3jkmvlkymeapxb6gs1ud5vuik3ci7pvsz5ke8zvpfsjc",
    "chain": "solana",
    "addr": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "valeur": 3.0614355231143553
-  },
-  "solana:EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump": {
-   "nom": "DECLAUDE (solana)",
-   "mise": 10,
-   "prix0": 0.0003771,
-   "t0": 1797729334.8098872,
-   "url": "https://dexscreener.com/solana/bgipfw4n815gdypqr8rcrtavs9tnajcdn6paqaqbvgdw",
-   "chain": "solana",
-   "addr": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-   "valeur": 0.03609122248740387
+   "valeur": 3.512165450121654
   },
   "solana:6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": {
    "nom": "LOLCOIN (solana)",
@@ -80,7 +50,7 @@
    "url": "https://dexscreener.com/solana/babcne15jw3yhbn9fhanc3pbi88r73n29bvz7pcpn98u",
    "chain": "solana",
    "addr": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
-   "valeur": 0.9258312020460358
+   "valeur": 0.7858056265984654
   },
   "base:0xB2000000000000000000004142e2a7F3734B2487": {
    "nom": "CODE (base)",
@@ -90,7 +60,7 @@
    "url": "https://dexscreener.com/base/0x3a47ab6796acb726f4e5993fa086312a33de419b8d4d65794e14c65696652218",
    "chain": "base",
    "addr": "0xB2000000000000000000004142e2a7F3734B2487",
-   "valeur": 2.120565045992116
+   "valeur": 1.9875164257555846
   },
   "ethereum:0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C": {
    "nom": "PEPEMAS (ethereum)",
@@ -120,7 +90,7 @@
    "url": "https://dexscreener.com/solana/8nn5gztdtkvkqjpaupa6m1qso561ir1perkye9guxtbv",
    "chain": "solana",
    "addr": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-   "valeur": 0.6527833001988071
+   "valeur": 0.014373757455268392
   },
   "solana:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": {
    "nom": "CC (solana)",
@@ -130,7 +100,7 @@
    "url": "https://dexscreener.com/solana/dqntzfy8dbcdkxyt9ql1bbomefx1dkbgg7d63hugzh1r",
    "chain": "solana",
    "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-   "valeur": 10.0
+   "valeur": 5.243676742751388
   },
   "solana:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": {
    "nom": "Cheesemas (solana)",
@@ -140,7 +110,7 @@
    "url": "https://dexscreener.com/solana/as8duz7azjg3jtkzradlxmudrwchcex2ynsawvz59xkp",
    "chain": "solana",
    "addr": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-   "valeur": 10.0
+   "valeur": 3.2398286937901495
   },
   "solana:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": {
    "nom": "mental (solana)",
@@ -150,9 +120,19 @@
    "url": "https://dexscreener.com/solana/2yjwss82fdynm4mqldmngy5glecmjzlkyoope3z456yc",
    "chain": "solana",
    "addr": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
+   "valeur": 0.07269129287598945
+  },
+  "bsc:0x5175Eda29877384Ac7BedD93F86154c4D59E7777": {
+   "nom": "屎币 (bsc)",
+   "mise": 10,
+   "prix0": 9.231e-11,
+   "t0": 1797905377.000036,
+   "url": "https://dexscreener.com/bsc/0x54bc681c773e6392136081a572043fa3405add6a",
+   "chain": "bsc",
+   "addr": "0x5175Eda29877384Ac7BedD93F86154c4D59E7777",
    "valeur": 10.0
   }
  },
- "fermees": 38,
+ "fermees": 41,
  "debut": "07/12/2026"
 }

@@ -1,17 +1,4 @@
 {
- "bsc:0xD240Cc6AfA9409DDbb700c8f2834473977EB6666": {
-  "nom": "祥绵绵 (bsc)",
-  "chain": "bsc",
-  "addr": "0xD240Cc6AfA9409DDbb700c8f2834473977EB6666",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0xdf11d86850bb3e3b578b2996b536c196a685df7f",
-  "t0": 1797771535.2294018,
-  "prix0": 3.42e-05,
-  "liq0": 21644.35,
-  "faits": [
-   24
-  ]
- },
  "ethereum:0xF0bAbe04202Ac9D7537c6C30423f7666EB81537C": {
   "nom": "PEPEMAS (ethereum)",
   "chain": "ethereum",
@@ -411,7 +398,9 @@
   "t0": 1797929398.16328,
   "prix0": 0.159,
   "liq0": 408793.22,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": {
   "nom": "Light (solana)",
@@ -422,7 +411,9 @@
   "t0": 1797929398.5875638,
   "prix0": 0.0001852,
   "liq0": 27881.79,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
   "nom": "SPILLY (solana)",
@@ -433,7 +424,9 @@
   "t0": 1797929399.3246932,
   "prix0": 0.0009264,
   "liq0": 62695.07,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump": {
   "nom": "SGRINCH (solana)",
@@ -631,6 +624,39 @@
   "t0": 1798012429.5680697,
   "prix0": 9.499e-07,
   "liq0": 23316.15,
+  "faits": []
+ },
+ "ethereum:0x71D5d64dF79c45eE7eAa0552C37488D46199a19d": {
+  "nom": "Clanker (ethereum)",
+  "chain": "ethereum",
+  "addr": "0x71D5d64dF79c45eE7eAa0552C37488D46199a19d",
+  "note": 5,
+  "url": "https://dexscreener.com/ethereum/0xdc0169b43d161863c5703076ea6d7294e6f873df",
+  "t0": 1798039511.0566256,
+  "prix0": 0.0001017,
+  "liq0": 22999.4,
+  "faits": []
+ },
+ "ethereum:0xC0e88378407003F65689DFB0F723bF7b2Ce151F1": {
+  "nom": "DIA (ethereum)",
+  "chain": "ethereum",
+  "addr": "0xC0e88378407003F65689DFB0F723bF7b2Ce151F1",
+  "note": 6,
+  "url": "https://dexscreener.com/ethereum/0x24e52ecd6aa49ee8fff15117c7575a703cb49124",
+  "t0": 1798039512.0297341,
+  "prix0": 0.0002451,
+  "liq0": 36355.21,
+  "faits": []
+ },
+ "bsc:0x880d732E10841Beda38F8b7E3376331080F17777": {
+  "nom": "胖五 (bsc)",
+  "chain": "bsc",
+  "addr": "0x880d732E10841Beda38F8b7E3376331080F17777",
+  "note": 5,
+  "url": "https://dexscreener.com/bsc/0x7e32dc5dd00117c45533200f4963cd4b810f6567",
+  "t0": 1798039512.9984167,
+  "prix0": 7.415e-05,
+  "liq0": 24956.02,
   "faits": []
  }
 }

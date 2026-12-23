@@ -1196,3 +1196,25 @@
 2026-12-22 22:37;ACTU;Claude, d’Anthropic, publie des notes examinant la mise à niveau de la cryptographie quantique proposée pour le bitcoin;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes
 2026-12-22 22:37;ACTU;Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins;;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins
 2026-12-22 22:37;ACTU;KBW dégrade la note de Coinbase (COIN) en raison de « l’incertitude cryptographique » alors que le Bitcoin se dirige ver;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on
+2026-12-23 02:45;NOUVEAU TOKEN;ZOLC (solana);9;liquidité 35 751 $ · volume 24 h 609 907 $ · âge 1.1 h · 1 h : +60 %  achats 18600 / ventes 2277 · site + réseaux · 5 min : +9 % · sécurité : 3877 détenteurs;https://dexscreener.com/solana/8vdgzpovb1dymzz7ikphezmaxgkvthcnsuyjojzc27yb
+2026-12-23 02:45;NOUVEAU TOKEN;FLOKIMAS (ethereum);7;liquidité 24 764 $ · volume 24 h 205 402 $ · âge 2.1 h · 1 h : +6 %  achats 215 / ventes 56 · site + réseaux · 5 min : -3 % · sécurité : création de tokens illimitée possible;https://dexscreener.com/ethereum/0xb33b23eb44ecc49a9c99a72ec53ac175e3e5504e
+2026-12-23 02:45;NOUVEAU TOKEN;ZSHIB (solana);7;liquidité 27 139 $ · volume 24 h 588 567 $ · âge 3.7 h · 1 h : -12 %  achats 215 / ventes 113 · promo payée (100) · 5 min : -9 % · sécurité : 295 détenteurs;https://dexscreener.com/solana/6ctzeeub8nzdirtdt7vztyuefuvwaqxs5lqtj6ejuwpy
+2026-12-23 02:45;NOUVEAU TOKEN;Sophistica (base);4;liquidité 61 213 $ · volume 24 h 218 $ · âge 0.0 h · 1 h : +1 %  achats 2 / ventes 0 · ni site ni réseaux · 5 min : +1 % · sécurité : contrôles OK;https://dexscreener.com/base/0x37a4588e42c6f66e790696ad84b208e7666d23b0
+2026-12-23 02:45;TENDANCE;Zcash (ZEC);;rang capitalisation : 11;https://www.coingecko.com/fr/pieces/zcash
+2026-12-23 02:45;TENDANCE;Bitcoin (BTC);;rang capitalisation : 1;https://www.coingecko.com/fr/pieces/bitcoin
+2026-12-23 02:45;TENDANCE;Ondo (ONDO);;rang capitalisation : 73;https://www.coingecko.com/fr/pieces/ondo-finance
+2026-12-23 02:45;TENDANCE;Solana (SOL);;rang capitalisation : 7;https://www.coingecko.com/fr/pieces/solana
+2026-12-23 02:45;TENDANCE;Hyperliquid (HYPE);;rang capitalisation : 10;https://www.coingecko.com/fr/pieces/hyperliquid
+2026-12-23 02:45;TENDANCE;Ethereum (ETH);;rang capitalisation : 2;https://www.coingecko.com/fr/pieces/ethereum
+2026-12-23 02:45;TENDANCE;Bittensor (TAO);;rang capitalisation : 40;https://www.coingecko.com/fr/pieces/bittensor
+2026-12-23 02:45;TENDANCE;Pearl (PEARL);;rang capitalisation : 83;https://www.coingecko.com/fr/pieces/pearl-2
+2026-12-23 02:45;TENDANCE;Sui (SUI);;rang capitalisation : 35;https://www.coingecko.com/fr/pieces/sui
+2026-12-23 02:45;TENDANCE;Starknet (STRK);;rang capitalisation : 100;https://www.coingecko.com/fr/pieces/starknet
+2026-12-23 02:45;ACTU;US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’;;https://cointelegraph.com/rss;https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2026-12-23 02:45;ACTU;Crypto exchange Paribu halts withdrawals after hot wallet incident;;https://cointelegraph.com/rss;https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+2026-12-23 02:45;ACTU;Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon
+2026-12-23 02:45;ACTU;Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering
+2026-12-23 02:45;ACTU;Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000
+2026-12-23 02:46;ACTU;Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand;;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand
+2026-12-23 02:46;ACTU;Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness
+2026-12-23 02:46;ACTU;Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap;⭐ Bitcoin;https://bitcoinmagazine.com/feed;https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap

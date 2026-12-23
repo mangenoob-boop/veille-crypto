@@ -1,56 +1,4 @@
 {
- "solana:6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump": {
-  "nom": "DOGEMAS (solana)",
-  "chain": "solana",
-  "addr": "6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump",
-  "note": 4,
-  "url": "https://dexscreener.com/solana/hhqepj9976jwrsfwsu3g4bhx7xacbxzhyfvdlvbejebq",
-  "t0": 1797749252.4573245,
-  "prix0": 0.0002778,
-  "liq0": 33075.92,
-  "faits": [
-   24
-  ]
- },
- "solana:6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": {
-  "nom": "LOLCOIN (solana)",
-  "chain": "solana",
-  "addr": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/babcne15jw3yhbn9fhanc3pbi88r73n29bvz7pcpn98u",
-  "t0": 1797749252.8774014,
-  "prix0": 6.256e-05,
-  "liq0": 21228.31,
-  "faits": [
-   24
-  ]
- },
- "base:0xB2000000000000000000004142e2a7F3734B2487": {
-  "nom": "CODE (base)",
-  "chain": "base",
-  "addr": "0xB2000000000000000000004142e2a7F3734B2487",
-  "note": 8,
-  "url": "https://dexscreener.com/base/0x3a47ab6796acb726f4e5993fa086312a33de419b8d4d65794e14c65696652218",
-  "t0": 1797749253.2150114,
-  "prix0": 6.088e-05,
-  "liq0": 35628.6,
-  "faits": [
-   24
-  ]
- },
- "solana:7JuGdjFxwfdUXD38F4DR21jT3HxNA2JpVT73LePrETCH": {
-  "nom": "POOP (solana)",
-  "chain": "solana",
-  "addr": "7JuGdjFxwfdUXD38F4DR21jT3HxNA2JpVT73LePrETCH",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/3ozoewxksvjy2k4wawzp6btymkxghwjvaezrrhrfxjqb",
-  "t0": 1797749253.5813818,
-  "prix0": 6.562e-05,
-  "liq0": 20670.17,
-  "faits": [
-   24
-  ]
- },
  "bsc:0xD240Cc6AfA9409DDbb700c8f2834473977EB6666": {
   "nom": "祥绵绵 (bsc)",
   "chain": "bsc",
@@ -398,7 +346,9 @@
   "t0": 1797905375.2680185,
   "prix0": 3.974e-05,
   "liq0": 21175.68,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
   "nom": "Pilly (solana)",
@@ -409,7 +359,9 @@
   "t0": 1797905375.957403,
   "prix0": 0.0007813,
   "liq0": 87091.49,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x1E068881322c79473A966Ba528d4588ae3223493": {
   "nom": "WOJAK (ethereum)",
@@ -420,7 +372,9 @@
   "t0": 1797905376.2416115,
   "prix0": 0.0002105,
   "liq0": 33576.54,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:VEfqar7jw1AbNgEuAwPn23RCSUwGmQtDYFicw16bLow": {
   "nom": "BLOW (solana)",
@@ -431,7 +385,9 @@
   "t0": 1797905376.622356,
   "prix0": 0.08162,
   "liq0": 24487.15,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x5175Eda29877384Ac7BedD93F86154c4D59E7777": {
   "nom": "屎币 (bsc)",
@@ -442,7 +398,9 @@
   "t0": 1797905376.999873,
   "prix0": 9.231e-11,
   "liq0": 26115.67,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x64bDe7A0900e479a84358ba0D687EbFb91060EEc": {
   "nom": "UPDOG (bsc)",
@@ -651,6 +609,28 @@
   "t0": 1797990335.1108646,
   "prix0": 3.901e-06,
   "liq0": 61213.39,
+  "faits": []
+ },
+ "bsc:0x4F3C5AB22e75E0Ed998b28E34F8FC07964E57777": {
+  "nom": "NU8 (bsc)",
+  "chain": "bsc",
+  "addr": "0x4F3C5AB22e75E0Ed998b28E34F8FC07964E57777",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0x9661143a30ff30793403722abec5071a98e9620e",
+  "t0": 1798012428.8053346,
+  "prix0": 0.0002906,
+  "liq0": 41664.37,
+  "faits": []
+ },
+ "solana:4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND": {
+  "nom": "LMEOW (solana)",
+  "chain": "solana",
+  "addr": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/9jh4tc68wqslhgzgrukgh2ypvxtfm7qezc2bgmqzhw21",
+  "t0": 1798012429.5680697,
+  "prix0": 9.499e-07,
+  "liq0": 23316.15,
   "faits": []
  }
 }

@@ -1,69 +1,4 @@
 {
- "solana:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": {
-  "nom": "CC (solana)",
-  "chain": "solana",
-  "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/dqntzfy8dbcdkxyt9ql1bbomefx1dkbgg7d63hugzh1r",
-  "t0": 1797883980.47376,
-  "prix0": 0.0003242,
-  "liq0": 36306.32,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x6037f006EF0e45029844561874784D08fF557777": {
-  "nom": "建 (bsc)",
-  "chain": "bsc",
-  "addr": "0x6037f006EF0e45029844561874784D08fF557777",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0x5ee33c534c5f5e09f5f6dba591adb1aa02c53125",
-  "t0": 1797883981.1397052,
-  "prix0": 0.0002767,
-  "liq0": 106074.25,
-  "faits": [
-   24
-  ]
- },
- "solana:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": {
-  "nom": "Cheesemas (solana)",
-  "chain": "solana",
-  "addr": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/as8duz7azjg3jtkzradlxmudrwchcex2ynsawvz59xkp",
-  "t0": 1797883981.6603355,
-  "prix0": 0.0002335,
-  "liq0": 30370.03,
-  "faits": [
-   24
-  ]
- },
- "ethereum:0x671A05FC004e7c334D80a33CB3B9B63480e1C8Ee": {
-  "nom": "SCRIBY (ethereum)",
-  "chain": "ethereum",
-  "addr": "0x671A05FC004e7c334D80a33CB3B9B63480e1C8Ee",
-  "note": 7,
-  "url": "https://dexscreener.com/ethereum/0xf3aba412c25207504a9b723c57ef165799783f27072b23ec56038ab184b29741",
-  "t0": 1797883982.7688162,
-  "prix0": 6.458e-05,
-  "liq0": 28247.67,
-  "faits": [
-   24
-  ]
- },
- "solana:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": {
-  "nom": "mental (solana)",
-  "chain": "solana",
-  "addr": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/2yjwss82fdynm4mqldmngy5glecmjzlkyoope3z456yc",
-  "t0": 1797883983.4249537,
-  "prix0": 0.0001516,
-  "liq0": 24259.93,
-  "faits": [
-   24
-  ]
- },
  "base:0xAf804c67c1809deB5866772838672c99b47f0701": {
   "nom": "Pickles (base)",
   "chain": "base",
@@ -411,7 +346,9 @@
   "t0": 1798039511.0566256,
   "prix0": 0.0001017,
   "liq0": 22999.4,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0xC0e88378407003F65689DFB0F723bF7b2Ce151F1": {
   "nom": "DIA (ethereum)",
@@ -422,7 +359,9 @@
   "t0": 1798039512.0297341,
   "prix0": 0.0002451,
   "liq0": 36355.21,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x880d732E10841Beda38F8b7E3376331080F17777": {
   "nom": "胖五 (bsc)",
@@ -433,7 +372,9 @@
   "t0": 1798039512.9984167,
   "prix0": 7.415e-05,
   "liq0": 24956.02,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump": {
   "nom": "Monkey (solana)",
@@ -609,6 +550,50 @@
   "t0": 1798124351.4097242,
   "prix0": 0.0001743,
   "liq0": 37754.79,
+  "faits": []
+ },
+ "bsc:0xf6E1452d1b37329AF486754091c28c1A42d97777": {
+  "nom": "女兒 (bsc)",
+  "chain": "bsc",
+  "addr": "0xf6E1452d1b37329AF486754091c28c1A42d97777",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0x34b2b89363a61fcecf41e65c553693737ce97386",
+  "t0": 1798144196.2803047,
+  "prix0": 0.0001339,
+  "liq0": 74148.98,
+  "faits": []
+ },
+ "bsc:0x0dC7C94a5e0D912613682c10BB7183aecb137777": {
+  "nom": "PQA (bsc)",
+  "chain": "bsc",
+  "addr": "0x0dC7C94a5e0D912613682c10BB7183aecb137777",
+  "note": 8,
+  "url": "https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
+  "t0": 1798144196.9908302,
+  "prix0": 7.435e-05,
+  "liq0": 21583.53,
+  "faits": []
+ },
+ "solana:rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
+  "nom": "Ultron (solana)",
+  "chain": "solana",
+  "addr": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/7mzxhgg1t8ecfkzkezk2ydktmmqbeukedx1gjuyzcfrj",
+  "t0": 1798144197.3241613,
+  "prix0": 0.0002476,
+  "liq0": 33837.18,
+  "faits": []
+ },
+ "solana:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": {
+  "nom": "KEKIUS (solana)",
+  "chain": "solana",
+  "addr": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/d82cfwxyfnnsmwmpnamtxm6t2uw3ngx7n4zx9of3m3nf",
+  "t0": 1798144197.677662,
+  "prix0": 0.0001442,
+  "liq0": 25464.21,
   "faits": []
  }
 }

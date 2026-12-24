@@ -1,30 +1,4 @@
 {
- "solana:4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump": {
-  "nom": "MYSANTA (solana)",
-  "chain": "solana",
-  "addr": "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/dsuigu69is7zef4fvs5czxujdwuseu9rywvhvepcnuem",
-  "t0": 1797823683.9129584,
-  "prix0": 0.0001961,
-  "liq0": 27540.41,
-  "faits": [
-   24
-  ]
- },
- "base:0xc1432f67b14920cb324b6658b3d22994509de50b": {
-  "nom": "DAUGHTER (base)",
-  "chain": "base",
-  "addr": "0xc1432f67b14920cb324b6658b3d22994509de50b",
-  "note": 3,
-  "url": "https://dexscreener.com/base/0x4dd9da237d32a71cb8437739bfd96b0de4a568958f505d68bd32468c9c0faab7",
-  "t0": 1797823685.3575668,
-  "prix0": 0.0001,
-  "liq0": 30138.3,
-  "faits": [
-   24
-  ]
- },
  "solana:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
   "nom": "MIRIN (solana)",
   "chain": "solana",
@@ -385,7 +359,9 @@
   "t0": 1797990307.209114,
   "prix0": 0.0003004,
   "liq0": 35751.12,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "ethereum:0x57Ade9e48ee32540372BBc874672C42377F53b86": {
   "nom": "FLOKIMAS (ethereum)",
@@ -396,7 +372,9 @@
   "t0": 1797990316.437463,
   "prix0": 0.000115,
   "liq0": 24764.27,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
   "nom": "ZSHIB (solana)",
@@ -407,7 +385,9 @@
   "t0": 1797990325.7388332,
   "prix0": 0.0001645,
   "liq0": 27138.69,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "base:0x9780eaa26e7013de69888797bd096aade96bdfb9": {
   "nom": "Sophistica (base)",
@@ -418,7 +398,9 @@
   "t0": 1797990335.1108646,
   "prix0": 3.901e-06,
   "liq0": 61213.39,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x4F3C5AB22e75E0Ed998b28E34F8FC07964E57777": {
   "nom": "NU8 (bsc)",
@@ -583,6 +565,39 @@
   "t0": 1798074184.506829,
   "prix0": 0.0001419,
   "liq0": 24075.94,
+  "faits": []
+ },
+ "bsc:0x39B565d7aBb813175FE08E681a6eD7E5844A7777": {
+  "nom": "EMBER (bsc)",
+  "chain": "bsc",
+  "addr": "0x39B565d7aBb813175FE08E681a6eD7E5844A7777",
+  "note": 7,
+  "url": "https://dexscreener.com/bsc/0x47c527cbb20c215d1a511cbbe2958139171561d8",
+  "t0": 1798097023.8484557,
+  "prix0": 0.0001198,
+  "liq0": 27092.02,
+  "faits": []
+ },
+ "solana:ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
+  "nom": "QSOLC (solana)",
+  "chain": "solana",
+  "addr": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/9mh3zrjpb2w56zzjpe58s9z1akf2qunmzxnlxw2gnarv",
+  "t0": 1798097024.292284,
+  "prix0": 0.0004744,
+  "liq0": 45683.94,
+  "faits": []
+ },
+ "solana:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
+  "nom": "KolMas (solana)",
+  "chain": "solana",
+  "addr": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/e4gphvwtnbh1ylimune5dqho8pf4uvtegifwcjr1pjpw",
+  "t0": 1798097024.6203434,
+  "prix0": 0.0005178,
+  "liq0": 50746.06,
   "faits": []
  }
 }

@@ -1,43 +1,4 @@
 {
- "bsc:0x64bDe7A0900e479a84358ba0D687EbFb91060EEc": {
-  "nom": "UPDOG (bsc)",
-  "chain": "bsc",
-  "addr": "0x64bDe7A0900e479a84358ba0D687EbFb91060EEc",
-  "note": 8,
-  "url": "https://dexscreener.com/bsc/0xcc51420cb6a6ecf6ffb147499cf7a2118d1b2793",
-  "t0": 1797929398.16328,
-  "prix0": 0.159,
-  "liq0": 408793.22,
-  "faits": [
-   24
-  ]
- },
- "solana:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": {
-  "nom": "Light (solana)",
-  "chain": "solana",
-  "addr": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/bj2ofzarimjcqxo932v8b2fmhutjnbdqvwdp1vph3c2u",
-  "t0": 1797929398.5875638,
-  "prix0": 0.0001852,
-  "liq0": 27881.79,
-  "faits": [
-   24
-  ]
- },
- "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
-  "nom": "SPILLY (solana)",
-  "chain": "solana",
-  "addr": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/cpwrwknno29u5gcurn56yroo9fbvuepytls9acfpejfo",
-  "t0": 1797929399.3246932,
-  "prix0": 0.0009264,
-  "liq0": 62695.07,
-  "faits": [
-   24
-  ]
- },
  "solana:49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump": {
   "nom": "SGRINCH (solana)",
   "chain": "solana",
@@ -450,7 +411,9 @@
   "t0": 1798097023.8484557,
   "prix0": 0.0001198,
   "liq0": 27092.02,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
   "nom": "QSOLC (solana)",
@@ -461,7 +424,9 @@
   "t0": 1798097024.292284,
   "prix0": 0.0004744,
   "liq0": 45683.94,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
   "nom": "KolMas (solana)",
@@ -472,7 +437,9 @@
   "t0": 1798097024.6203434,
   "prix0": 0.0005178,
   "liq0": 50746.06,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x70E07d1F3b4B88C991d8a5825E99A9D17cAC7777": {
   "nom": "DONOR (bsc)",
@@ -659,6 +626,39 @@
   "t0": 1798181883.8811567,
   "prix0": 1.216e-05,
   "liq0": 132396.71,
+  "faits": []
+ },
+ "solana:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
+  "nom": "JELLYT (solana)",
+  "chain": "solana",
+  "addr": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/2j9ojyfcvcfzhaa1tpwojocmrghsuk7anurme11ttdfv",
+  "t0": 1798209217.7028663,
+  "prix0": 0.00114,
+  "liq0": 93526.02,
+  "faits": []
+ },
+ "bsc:0x8b3854249054221eF6C6Bd5b99086B3d135CFFFf": {
+  "nom": "XMF (bsc)",
+  "chain": "bsc",
+  "addr": "0x8b3854249054221eF6C6Bd5b99086B3d135CFFFf",
+  "note": 3,
+  "url": "https://dexscreener.com/bsc/0x0bfdac6710eae5166fc9edf0bb449cea635d3ed4",
+  "t0": 1798209218.7927258,
+  "prix0": 8.272e-09,
+  "liq0": 30432.31,
+  "faits": []
+ },
+ "solana:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
+  "nom": "RACCT (solana)",
+  "chain": "solana",
+  "addr": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/hg4wstzzgckhvi6srmajvzrgpyh9rxdufbhyfkst7fnx",
+  "t0": 1798209219.12676,
+  "prix0": 0.0001361,
+  "liq0": 26148.64,
   "faits": []
  }
 }

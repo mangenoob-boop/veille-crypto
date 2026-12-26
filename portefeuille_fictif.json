@@ -1,5 +1,5 @@
 {
- "cash": 134910.11826546912,
+ "cash": 134900.11826546912,
  "depart": 100,
  "ouvertes": {
   "solana:BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/bsc/0x13a142f4532124f1b5fb624bd7f6950b95d856bc",
    "chain": "bsc",
    "addr": "0x60175e49155720c9bB229fdf366Bd73fadca7777",
-   "valeur": 1.2310855263157894
+   "valeur": 1.1818804824561404
   },
   "solana:3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump": {
    "nom": "GIVEMAS (solana)",
@@ -40,7 +40,7 @@
    "url": "https://dexscreener.com/solana/9mh3zrjpb2w56zzjpe58s9z1akf2qunmzxnlxw2gnarv",
    "chain": "solana",
    "addr": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-   "valeur": 0.04011382799325464
+   "valeur": 0.044477234401349076
   },
   "solana:EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump": {
    "nom": "GIRK (solana)",
@@ -50,7 +50,7 @@
    "url": "https://dexscreener.com/solana/gqbqcl2eughv4qrpn2ztadqvbk51byrvp1zgcdteixmu",
    "chain": "solana",
    "addr": "EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump",
-   "valeur": 9.410229645093946
+   "valeur": 9.38152400835073
   },
   "bsc:0x0dC7C94a5e0D912613682c10BB7183aecb137777": {
    "nom": "PQA (bsc)",
@@ -60,7 +60,7 @@
    "url": "https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
    "chain": "bsc",
    "addr": "0x0dC7C94a5e0D912613682c10BB7183aecb137777",
-   "valeur": 9.506388702084733
+   "valeur": 14.028244788164088
   },
   "solana:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": {
    "nom": "ULTRON (solana)",
@@ -70,7 +70,7 @@
    "url": "https://dexscreener.com/solana/cexme1mq1pkyj1usze5i4zca8gdnhuwyqk7spvjmqjqv",
    "chain": "solana",
    "addr": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
-   "valeur": 0.11713859910581222
+   "valeur": 0.11892697466467957
   },
   "solana:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
    "nom": "SANT (solana)",
@@ -80,7 +80,7 @@
    "url": "https://dexscreener.com/solana/blsebsevydykjaovsyby2nmdrisodx2gzlaob5puqee2",
    "chain": "solana",
    "addr": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "valeur": 0.04764560099132589
+   "valeur": 0.047800495662949194
   },
   "base:0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc": {
    "nom": "bOHM (base)",
@@ -90,7 +90,7 @@
    "url": "https://dexscreener.com/base/0xfacf4de403147c626886d8a6a7c22d0e0744ef97b1ca1e40f8971c77cf8f595b",
    "chain": "base",
    "addr": "0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc",
-   "valeur": 0.5198067632850241
+   "valeur": 0.514975845410628
   },
   "solana:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
    "nom": "JELLYT (solana)",
@@ -100,7 +100,7 @@
    "url": "https://dexscreener.com/solana/2j9ojyfcvcfzhaa1tpwojocmrghsuk7anurme11ttdfv",
    "chain": "solana",
    "addr": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-   "valeur": 1.7307017543859649
+   "valeur": 1.830701754385965
   },
   "solana:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
    "nom": "RACCT (solana)",
@@ -110,7 +110,7 @@
    "url": "https://dexscreener.com/solana/hg4wstzzgckhvi6srmajvzrgpyh9rxdufbhyfkst7fnx",
    "chain": "solana",
    "addr": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
-   "valeur": 2.393093313739897
+   "valeur": 2.360029390154298
   },
   "solana:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": {
    "nom": "STARKT (solana)",
@@ -130,7 +130,7 @@
    "url": "https://dexscreener.com/solana/9jvscmpu81txq2vqvusjh9p375i4sehpg6c46yjzq9cm",
    "chain": "solana",
    "addr": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-   "valeur": 0.016647443291041907
+   "valeur": 0.016673074458541586
   },
   "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
    "nom": "INFR (solana)",
@@ -140,6 +140,16 @@
    "url": "https://dexscreener.com/solana/2tbq9xsoxh84thlvsfsgzzrummz2wt5lrthhnfrpsc6a",
    "chain": "solana",
    "addr": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+   "valeur": 15.593607305936072
+  },
+  "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
+   "nom": "ZANT (solana)",
+   "mise": 10,
+   "prix0": 0.0004841,
+   "t0": 1798317406.800197,
+   "url": "https://dexscreener.com/solana/4sef85vcu9ne7nuf6ufbeuudwvlrgs6kuyxbpsb4q3wf",
+   "chain": "solana",
+   "addr": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
    "valeur": 10.0
   }
  },

@@ -1,43 +1,4 @@
 {
- "ethereum:0x71D5d64dF79c45eE7eAa0552C37488D46199a19d": {
-  "nom": "Clanker (ethereum)",
-  "chain": "ethereum",
-  "addr": "0x71D5d64dF79c45eE7eAa0552C37488D46199a19d",
-  "note": 5,
-  "url": "https://dexscreener.com/ethereum/0xdc0169b43d161863c5703076ea6d7294e6f873df",
-  "t0": 1798039511.0566256,
-  "prix0": 0.0001017,
-  "liq0": 22999.4,
-  "faits": [
-   24
-  ]
- },
- "ethereum:0xC0e88378407003F65689DFB0F723bF7b2Ce151F1": {
-  "nom": "DIA (ethereum)",
-  "chain": "ethereum",
-  "addr": "0xC0e88378407003F65689DFB0F723bF7b2Ce151F1",
-  "note": 6,
-  "url": "https://dexscreener.com/ethereum/0x24e52ecd6aa49ee8fff15117c7575a703cb49124",
-  "t0": 1798039512.0297341,
-  "prix0": 0.0002451,
-  "liq0": 36355.21,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x880d732E10841Beda38F8b7E3376331080F17777": {
-  "nom": "胖五 (bsc)",
-  "chain": "bsc",
-  "addr": "0x880d732E10841Beda38F8b7E3376331080F17777",
-  "note": 5,
-  "url": "https://dexscreener.com/bsc/0x7e32dc5dd00117c45533200f4963cd4b810f6567",
-  "t0": 1798039512.9984167,
-  "prix0": 7.415e-05,
-  "liq0": 24956.02,
-  "faits": [
-   24
-  ]
- },
  "solana:7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump": {
   "nom": "Monkey (solana)",
   "chain": "solana",
@@ -437,7 +398,9 @@
   "t0": 1798209217.7028663,
   "prix0": 0.00114,
   "liq0": 93526.02,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x8b3854249054221eF6C6Bd5b99086B3d135CFFFf": {
   "nom": "XMF (bsc)",
@@ -448,7 +411,9 @@
   "t0": 1798209218.7927258,
   "prix0": 8.272e-09,
   "liq0": 30432.31,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
   "nom": "RACCT (solana)",
@@ -459,7 +424,9 @@
   "t0": 1798209219.12676,
   "prix0": 0.0001361,
   "liq0": 26148.64,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": {
   "nom": "MEMEMAS (solana)",
@@ -646,6 +613,17 @@
   "t0": 1798283798.5144165,
   "prix0": 0.0001802,
   "liq0": 31190.37,
+  "faits": []
+ },
+ "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
+  "nom": "INFR (solana)",
+  "chain": "solana",
+  "addr": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/2tbq9xsoxh84thlvsfsgzzrummz2wt5lrthhnfrpsc6a",
+  "t0": 1798304143.2813058,
+  "prix0": 0.0001314,
+  "liq0": 39415.18,
   "faits": []
  }
 }

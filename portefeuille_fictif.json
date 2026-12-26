@@ -10,7 +10,7 @@
    "url": "https://dexscreener.com/solana/57ejdqmeyj5ghxmyv1j5mewn5bjdxubjz1fjrrn9szb7",
    "chain": "solana",
    "addr": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
-   "valeur": 0.04531304047042546
+   "valeur": 0.04410238671739883
   },
   "bsc:0x60175e49155720c9bB229fdf366Bd73fadca7777": {
    "nom": "无为 (bsc)",
@@ -20,7 +20,7 @@
    "url": "https://dexscreener.com/bsc/0x13a142f4532124f1b5fb624bd7f6950b95d856bc",
    "chain": "bsc",
    "addr": "0x60175e49155720c9bB229fdf366Bd73fadca7777",
-   "valeur": 1.820175438596491
+   "valeur": 1.5213815789473684
   },
   "solana:3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump": {
    "nom": "GIVEMAS (solana)",
@@ -40,7 +40,7 @@
    "url": "https://dexscreener.com/solana/9mh3zrjpb2w56zzjpe58s9z1akf2qunmzxnlxw2gnarv",
    "chain": "solana",
    "addr": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-   "valeur": 0.03353709949409781
+   "valeur": 0.03707841483979764
   },
   "solana:EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump": {
    "nom": "GIRK (solana)",
@@ -50,7 +50,7 @@
    "url": "https://dexscreener.com/solana/gqbqcl2eughv4qrpn2ztadqvbk51byrvp1zgcdteixmu",
    "chain": "solana",
    "addr": "EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump",
-   "valeur": 9.809498956158663
+   "valeur": 9.37891440501044
   },
   "bsc:0x0dC7C94a5e0D912613682c10BB7183aecb137777": {
    "nom": "PQA (bsc)",
@@ -60,7 +60,7 @@
    "url": "https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
    "chain": "bsc",
    "addr": "0x0dC7C94a5e0D912613682c10BB7183aecb137777",
-   "valeur": 8.336247478143914
+   "valeur": 6.457296570275722
   },
   "solana:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": {
    "nom": "ULTRON (solana)",
@@ -70,7 +70,7 @@
    "url": "https://dexscreener.com/solana/cexme1mq1pkyj1usze5i4zca8gdnhuwyqk7spvjmqjqv",
    "chain": "solana",
    "addr": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
-   "valeur": 0.1314456035767511
+   "valeur": 0.11788375558867362
   },
   "solana:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
    "nom": "SANT (solana)",
@@ -80,7 +80,7 @@
    "url": "https://dexscreener.com/solana/blsebsevydykjaovsyby2nmdrisodx2gzlaob5puqee2",
    "chain": "solana",
    "addr": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "valeur": 2.0117719950433703
+   "valeur": 0.05034076827757125
   },
   "base:0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc": {
    "nom": "bOHM (base)",
@@ -90,7 +90,7 @@
    "url": "https://dexscreener.com/base/0xfacf4de403147c626886d8a6a7c22d0e0744ef97b1ca1e40f8971c77cf8f595b",
    "chain": "base",
    "addr": "0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc",
-   "valeur": 0.7995169082125603
+   "valeur": 0.5832528180354266
   },
   "solana:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
    "nom": "JELLYT (solana)",
@@ -100,7 +100,7 @@
    "url": "https://dexscreener.com/solana/2j9ojyfcvcfzhaa1tpwojocmrghsuk7anurme11ttdfv",
    "chain": "solana",
    "addr": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-   "valeur": 2.2473684210526317
+   "valeur": 2.0429824561403507
   },
   "solana:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
    "nom": "RACCT (solana)",
@@ -110,7 +110,7 @@
    "url": "https://dexscreener.com/solana/hg4wstzzgckhvi6srmajvzrgpyh9rxdufbhyfkst7fnx",
    "chain": "solana",
    "addr": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
-   "valeur": 2.2777369581190303
+   "valeur": 2.2880235121234382
   },
   "solana:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": {
    "nom": "STARKT (solana)",
@@ -120,7 +120,7 @@
    "url": "https://dexscreener.com/solana/waf14nht4svy3zjahefygqos5ycgk5wlv46q9hdn5kb",
    "chain": "solana",
    "addr": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump",
-   "valeur": 10.0
+   "valeur": 0.030619235836627144
   },
   "solana:4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
    "nom": "JellyStocks (solana)",
@@ -130,7 +130,7 @@
    "url": "https://dexscreener.com/solana/9jvscmpu81txq2vqvusjh9p375i4sehpg6c46yjzq9cm",
    "chain": "solana",
    "addr": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-   "valeur": 10.0
+   "valeur": 0.0157119056773036
   }
  },
  "fermees": 60,

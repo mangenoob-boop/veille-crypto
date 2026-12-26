@@ -1,30 +1,4 @@
 {
- "bsc:0x4F3C5AB22e75E0Ed998b28E34F8FC07964E57777": {
-  "nom": "NU8 (bsc)",
-  "chain": "bsc",
-  "addr": "0x4F3C5AB22e75E0Ed998b28E34F8FC07964E57777",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0x9661143a30ff30793403722abec5071a98e9620e",
-  "t0": 1798012428.8053346,
-  "prix0": 0.0002906,
-  "liq0": 41664.37,
-  "faits": [
-   24
-  ]
- },
- "solana:4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND": {
-  "nom": "LMEOW (solana)",
-  "chain": "solana",
-  "addr": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/9jh4tc68wqslhgzgrukgh2ypvxtfm7qezc2bgmqzhw21",
-  "t0": 1798012429.5680697,
-  "prix0": 9.499e-07,
-  "liq0": 23316.15,
-  "faits": [
-   24
-  ]
- },
  "ethereum:0x71D5d64dF79c45eE7eAa0552C37488D46199a19d": {
   "nom": "Clanker (ethereum)",
   "chain": "ethereum",
@@ -372,7 +346,9 @@
   "t0": 1798181880.217267,
   "prix0": 0.0001342,
   "liq0": 44523.29,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
   "nom": "SANT (solana)",
@@ -383,7 +359,9 @@
   "t0": 1798181881.2748125,
   "prix0": 0.0003228,
   "liq0": 36887.35,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
   "nom": "2099 (solana)",
@@ -394,7 +372,9 @@
   "t0": 1798181881.6801145,
   "prix0": 0.0002104,
   "liq0": 33120.8,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": {
   "nom": "JESUS (solana)",
@@ -405,7 +385,9 @@
   "t0": 1798181882.1253738,
   "prix0": 0.000253,
   "liq0": 32049.31,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "base:0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc": {
   "nom": "bOHM (base)",
@@ -416,7 +398,9 @@
   "t0": 1798181882.538572,
   "prix0": 0.0001242,
   "liq0": 40782.79,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump": {
   "nom": "67MAS (solana)",
@@ -427,7 +411,9 @@
   "t0": 1798181882.9808633,
   "prix0": 0.0001444,
   "liq0": 23949.93,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0xc11b1532c6104da950d33700f76a28af67fc0a0a": {
   "nom": "币安股票 (bsc)",
@@ -438,7 +424,9 @@
   "t0": 1798181883.8811567,
   "prix0": 1.216e-05,
   "liq0": 132396.71,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
   "nom": "JELLYT (solana)",
@@ -636,6 +624,28 @@
   "t0": 1798259500.5769453,
   "prix0": 6.877e-05,
   "liq0": 26017.06,
+  "faits": []
+ },
+ "base:0xB095E46785b8e90aa29Ed7a3548F68F61dec0dEd": {
+  "nom": "VISOR (base)",
+  "chain": "base",
+  "addr": "0xB095E46785b8e90aa29Ed7a3548F68F61dec0dEd",
+  "note": 5,
+  "url": "https://dexscreener.com/base/0x9691f1cb9e420f9fae6c9b3dbdc83eeb42d11214",
+  "t0": 1798283798.1876109,
+  "prix0": 4.143e-07,
+  "liq0": 26690.83,
+  "faits": []
+ },
+ "solana:4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": {
+  "nom": "Freenet (solana)",
+  "chain": "solana",
+  "addr": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+  "note": 4,
+  "url": "https://dexscreener.com/solana/3ru5s2zzuj21oz7jpqnjajcvufkhcv6tb7tievrwfyax",
+  "t0": 1798283798.5144165,
+  "prix0": 0.0001802,
+  "liq0": 31190.37,
   "faits": []
  }
 }

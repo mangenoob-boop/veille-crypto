@@ -1,56 +1,4 @@
 {
- "bsc:0xf6E1452d1b37329AF486754091c28c1A42d97777": {
-  "nom": "女兒 (bsc)",
-  "chain": "bsc",
-  "addr": "0xf6E1452d1b37329AF486754091c28c1A42d97777",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0x34b2b89363a61fcecf41e65c553693737ce97386",
-  "t0": 1798144196.2803047,
-  "prix0": 0.0001339,
-  "liq0": 74148.98,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x0dC7C94a5e0D912613682c10BB7183aecb137777": {
-  "nom": "PQA (bsc)",
-  "chain": "bsc",
-  "addr": "0x0dC7C94a5e0D912613682c10BB7183aecb137777",
-  "note": 8,
-  "url": "https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
-  "t0": 1798144196.9908302,
-  "prix0": 7.435e-05,
-  "liq0": 21583.53,
-  "faits": [
-   24
-  ]
- },
- "solana:rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
-  "nom": "Ultron (solana)",
-  "chain": "solana",
-  "addr": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/7mzxhgg1t8ecfkzkezk2ydktmmqbeukedx1gjuyzcfrj",
-  "t0": 1798144197.3241613,
-  "prix0": 0.0002476,
-  "liq0": 33837.18,
-  "faits": [
-   24
-  ]
- },
- "solana:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": {
-  "nom": "KEKIUS (solana)",
-  "chain": "solana",
-  "addr": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/d82cfwxyfnnsmwmpnamtxm6t2uw3ngx7n4zx9of3m3nf",
-  "t0": 1798144197.677662,
-  "prix0": 0.0001442,
-  "liq0": 25464.21,
-  "faits": [
-   24
-  ]
- },
  "solana:EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump": {
   "nom": "SANTAPEPE (solana)",
   "chain": "solana",
@@ -463,7 +411,9 @@
   "t0": 1798317404.5191638,
   "prix0": 4.471e-05,
   "liq0": 20536.64,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": {
   "nom": "FRIED (solana)",
@@ -474,7 +424,9 @@
   "t0": 1798317405.0387344,
   "prix0": 0.0002203,
   "liq0": 30162.8,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "bsc:0x1c1530A8Df5833102E396e2C5c7D7eD689277777": {
   "nom": "GMC (bsc)",
@@ -485,7 +437,9 @@
   "t0": 1798317405.755,
   "prix0": 0.0001089,
   "liq0": 67327.24,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
   "nom": "ZANT (solana)",
@@ -496,7 +450,9 @@
   "t0": 1798317406.8000593,
   "prix0": 0.0004841,
   "liq0": 75253.02,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": {
   "nom": "Cryptokoin (solana)",
@@ -716,6 +672,39 @@
   "t0": 1798394495.6629703,
   "prix0": 6.794e-05,
   "liq0": 26760.22,
+  "faits": []
+ },
+ "solana:F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
+  "nom": "RUSHPAD (solana)",
+  "chain": "solana",
+  "addr": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/6gzcyrrj6ftabxohapencmysts9ubq8r16yfe1t3zleb",
+  "t0": 1798409487.1328094,
+  "prix0": 0.0004068,
+  "liq0": 47407.36,
+  "faits": []
+ },
+ "bsc:0xb90A13D1C564e27e692F7688096F017a0D817777": {
+  "nom": "POPCZ (bsc)",
+  "chain": "bsc",
+  "addr": "0xb90A13D1C564e27e692F7688096F017a0D817777",
+  "note": 5,
+  "url": "https://dexscreener.com/bsc/0x15e4d626aeac695c853174ae71113dc6a3e1d682",
+  "t0": 1798409487.6032336,
+  "prix0": 0.0002198,
+  "liq0": 96250.33,
+  "faits": []
+ },
+ "base:0x9f4c76F421f47b3C234f841F477897f1D895177D": {
+  "nom": "INFI (base)",
+  "chain": "base",
+  "addr": "0x9f4c76F421f47b3C234f841F477897f1D895177D",
+  "note": 2,
+  "url": "https://dexscreener.com/base/0xedb67e8e9f77b8e48a4ff81b376699d5c8ba2c98",
+  "t0": 1798409488.2032728,
+  "prix0": 0.01143,
+  "liq0": 270978.72,
   "faits": []
  }
 }

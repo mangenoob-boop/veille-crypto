@@ -1,43 +1,4 @@
 {
- "bsc:0x39B565d7aBb813175FE08E681a6eD7E5844A7777": {
-  "nom": "EMBER (bsc)",
-  "chain": "bsc",
-  "addr": "0x39B565d7aBb813175FE08E681a6eD7E5844A7777",
-  "note": 7,
-  "url": "https://dexscreener.com/bsc/0x47c527cbb20c215d1a511cbbe2958139171561d8",
-  "t0": 1798097023.8484557,
-  "prix0": 0.0001198,
-  "liq0": 27092.02,
-  "faits": [
-   24
-  ]
- },
- "solana:ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
-  "nom": "QSOLC (solana)",
-  "chain": "solana",
-  "addr": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/9mh3zrjpb2w56zzjpe58s9z1akf2qunmzxnlxw2gnarv",
-  "t0": 1798097024.292284,
-  "prix0": 0.0004744,
-  "liq0": 45683.94,
-  "faits": [
-   24
-  ]
- },
- "solana:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
-  "nom": "KolMas (solana)",
-  "chain": "solana",
-  "addr": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/e4gphvwtnbh1ylimune5dqho8pf4uvtegifwcjr1pjpw",
-  "t0": 1798097024.6203434,
-  "prix0": 0.0005178,
-  "liq0": 50746.06,
-  "faits": [
-   24
-  ]
- },
  "bsc:0x70E07d1F3b4B88C991d8a5825E99A9D17cAC7777": {
   "nom": "DONOR (bsc)",
   "chain": "bsc",
@@ -502,7 +463,9 @@
   "t0": 1798283798.1876109,
   "prix0": 4.143e-07,
   "liq0": 26690.83,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": {
   "nom": "Freenet (solana)",
@@ -513,7 +476,9 @@
   "t0": 1798283798.5144165,
   "prix0": 0.0001802,
   "liq0": 31190.37,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
   "nom": "INFR (solana)",
@@ -700,6 +665,28 @@
   "t0": 1798349847.2554193,
   "prix0": 1.077e-05,
   "liq0": 20886.32,
+  "faits": []
+ },
+ "bsc:0x1c049FBaEcec99a4A22c81C41A1cA882B5167777": {
+  "nom": "POPCZ (bsc)",
+  "chain": "bsc",
+  "addr": "0x1c049FBaEcec99a4A22c81C41A1cA882B5167777",
+  "note": 6,
+  "url": "https://dexscreener.com/bsc/0xa2fcd5f78e8fad0940b30f3815e20b44ae1b4d74",
+  "t0": 1798373161.1754942,
+  "prix0": 7.672e-05,
+  "liq0": 23256.21,
+  "faits": []
+ },
+ "bsc:0x19Fe6ad4389eC7053fCE35D12Cd2573148b07777": {
+  "nom": "量子狗 (bsc)",
+  "chain": "bsc",
+  "addr": "0x19Fe6ad4389eC7053fCE35D12Cd2573148b07777",
+  "note": 9,
+  "url": "https://dexscreener.com/bsc/0x750fd007636be8c09543d436810594047b38c28f",
+  "t0": 1798373161.747721,
+  "prix0": 0.0002717,
+  "liq0": 43914.47,
   "faits": []
  }
 }

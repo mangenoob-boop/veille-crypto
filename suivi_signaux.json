@@ -1,56 +1,4 @@
 {
- "ethereum:0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D": {
-  "nom": "CLINK (ethereum)",
-  "chain": "ethereum",
-  "addr": "0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D",
-  "note": 4,
-  "url": "https://dexscreener.com/ethereum/0x4ab12a1f74001fdf95930b6a3d48139606487e143778c6686eae3e42609c5181",
-  "t0": 1798317404.5191638,
-  "prix0": 4.471e-05,
-  "liq0": 20536.64,
-  "faits": [
-   24
-  ]
- },
- "solana:EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": {
-  "nom": "FRIED (solana)",
-  "chain": "solana",
-  "addr": "EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/6za4pyq81scr9jh2dpxxk5nfgci8uaug1hk6wrz6gy6x",
-  "t0": 1798317405.0387344,
-  "prix0": 0.0002203,
-  "liq0": 30162.8,
-  "faits": [
-   24
-  ]
- },
- "bsc:0x1c1530A8Df5833102E396e2C5c7D7eD689277777": {
-  "nom": "GMC (bsc)",
-  "chain": "bsc",
-  "addr": "0x1c1530A8Df5833102E396e2C5c7D7eD689277777",
-  "note": 5,
-  "url": "https://dexscreener.com/bsc/0x771e79d09598c8936b0b83ef0dea50db414b0c87",
-  "t0": 1798317405.755,
-  "prix0": 0.0001089,
-  "liq0": 67327.24,
-  "faits": [
-   24
-  ]
- },
- "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
-  "nom": "ZANT (solana)",
-  "chain": "solana",
-  "addr": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
-  "note": 9,
-  "url": "https://dexscreener.com/solana/4sef85vcu9ne7nuf6ufbeuudwvlrgs6kuyxbpsb4q3wf",
-  "t0": 1798317406.8000593,
-  "prix0": 0.0004841,
-  "liq0": 75253.02,
-  "faits": [
-   24
-  ]
- },
  "solana:DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": {
   "nom": "Cryptokoin (solana)",
   "chain": "solana",
@@ -450,7 +398,9 @@
   "t0": 1798489326.6321328,
   "prix0": 0.0001065,
   "liq0": 20487.01,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": {
   "nom": "GPROINU (solana)",
@@ -461,7 +411,9 @@
   "t0": 1798489327.1871955,
   "prix0": 0.0001157,
   "liq0": 21583.66,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": {
   "nom": "ASC (solana)",
@@ -472,7 +424,9 @@
   "t0": 1798489327.8463275,
   "prix0": 0.0001303,
   "liq0": 60159.35,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
   "nom": "WOJAK27 (solana)",
@@ -681,6 +635,61 @@
   "t0": 1798568831.3800495,
   "prix0": 0.0001728,
   "liq0": 27598.5,
+  "faits": []
+ },
+ "solana:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
+  "nom": "Claudinator (solana)",
+  "chain": "solana",
+  "addr": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/8henqqoagxj3g9wgx1dgpb5x6yxpdyfzjk3nfzq2giym",
+  "t0": 1798588298.3869836,
+  "prix0": 0.001052,
+  "liq0": 67746.12,
+  "faits": []
+ },
+ "solana:7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": {
+  "nom": "QZEC (solana)",
+  "chain": "solana",
+  "addr": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/7hgxjx98f8jftsdxdepxwgjbshbyvwymrmejhcvaxmot",
+  "t0": 1798588299.985981,
+  "prix0": 0.0009927,
+  "liq0": 66211.06,
+  "faits": []
+ },
+ "solana:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": {
+  "nom": "Max (solana)",
+  "chain": "solana",
+  "addr": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/arfbfr7yg9xmezwryjzrnsdhbwcrczlfixxx5vhi2cpm",
+  "t0": 1798588300.4366267,
+  "prix0": 0.001113,
+  "liq0": 70362.16,
+  "faits": []
+ },
+ "solana:GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": {
+  "nom": "2027 (solana)",
+  "chain": "solana",
+  "addr": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
+  "note": 8,
+  "url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
+  "t0": 1798588300.8598394,
+  "prix0": 0.0003687,
+  "liq0": 40106.56,
+  "faits": []
+ },
+ "solana:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": {
+  "nom": "MEME2027 (solana)",
+  "chain": "solana",
+  "addr": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/3xtpdub3b8bicjwpbqaybw9y2iuqrombjltosy4hweeh",
+  "t0": 1798588301.331392,
+  "prix0": 0.0001272,
+  "liq0": 31328.08,
   "faits": []
  }
 }

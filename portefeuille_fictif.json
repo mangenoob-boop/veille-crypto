@@ -1,17 +1,7 @@
 {
- "cash": 134825.45771039577,
+ "cash": 134795.47411434297,
  "depart": 100,
  "ouvertes": {
-  "solana:4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
-   "nom": "JellyStocks (solana)",
-   "mise": 10,
-   "prix0": 0.0007803,
-   "t0": 1798259499.8507946,
-   "url": "https://dexscreener.com/solana/9jvscmpu81txq2vqvusjh9p375i4sehpg6c46yjzq9cm",
-   "chain": "solana",
-   "addr": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-   "valeur": 0.016583365372292706
-  },
   "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
    "nom": "INFR (solana)",
    "mise": 10,
@@ -20,7 +10,7 @@
    "url": "https://dexscreener.com/solana/2tbq9xsoxh84thlvsfsgzzrummz2wt5lrthhnfrpsc6a",
    "chain": "solana",
    "addr": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
-   "valeur": 6.339421613394217
+   "valeur": 5.630898021308981
   },
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
    "nom": "ZANT (solana)",
@@ -30,7 +20,7 @@
    "url": "https://dexscreener.com/solana/4sef85vcu9ne7nuf6ufbeuudwvlrgs6kuyxbpsb4q3wf",
    "chain": "solana",
    "addr": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
-   "valeur": 0.03228671762032638
+   "valeur": 0.03234868828754389
   },
   "solana:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": {
    "nom": "$1T (solana)",
@@ -40,7 +30,7 @@
    "url": "https://dexscreener.com/solana/fe58hqfcyb2ggrtw9fscjvr3vhkxqhfskts5rgvzdac9",
    "chain": "solana",
    "addr": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
-   "valeur": 0.09076354679802956
+   "valeur": 0.08423645320197044
   },
   "solana:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": {
    "nom": "1SOL (solana)",
@@ -50,7 +40,7 @@
    "url": "https://dexscreener.com/solana/7hyeea8bzokkjsruxfvmrcltstfovpejhzbbyqaju1tg",
    "chain": "solana",
    "addr": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
-   "valeur": 0.00748502994011976
+   "valeur": 0.007163854109961894
   },
   "bsc:0x19Fe6ad4389eC7053fCE35D12Cd2573148b07777": {
    "nom": "量子狗 (bsc)",
@@ -60,7 +50,7 @@
    "url": "https://dexscreener.com/bsc/0x750fd007636be8c09543d436810594047b38c28f",
    "chain": "bsc",
    "addr": "0x19Fe6ad4389eC7053fCE35D12Cd2573148b07777",
-   "valeur": 3.813029076186971
+   "valeur": 3.673536989326463
   },
   "solana:F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
    "nom": "RUSHPAD (solana)",
@@ -70,7 +60,7 @@
    "url": "https://dexscreener.com/solana/6gzcyrrj6ftabxohapencmysts9ubq8r16yfe1t3zleb",
    "chain": "solana",
    "addr": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
-   "valeur": 5.988200589970502
+   "valeur": 6.678957718780727
   },
   "solana:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
    "nom": "CLAVICULAR (solana)",
@@ -80,7 +70,7 @@
    "url": "https://dexscreener.com/solana/gvrv7blrtsn57sldk2h223dpkpz3r4becspwg4vnyum",
    "chain": "solana",
    "addr": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
-   "valeur": 0.02180520377619157
+   "valeur": 0.01990559521068386
   },
   "solana:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": {
    "nom": "BONNIE (solana)",
@@ -90,7 +80,7 @@
    "url": "https://dexscreener.com/solana/hlx3vjxy2qk9r172qdkhgoldr1n1tdfduo4yarypdsmm",
    "chain": "solana",
    "addr": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-   "valeur": 0.07450440528634361
+   "valeur": 0.07488986784140969
   },
   "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
    "nom": "2027 (solana)",
@@ -100,7 +90,7 @@
    "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
    "chain": "solana",
    "addr": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-   "valeur": 39.62746530314098
+   "valeur": 64.20745069393719
   },
   "solana:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
    "nom": "PCT (solana)",
@@ -110,7 +100,7 @@
    "url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
    "chain": "solana",
    "addr": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-   "valeur": 30.179186767746383
+   "valeur": 19.32460372157133
   },
   "solana:J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": {
    "nom": "ASC (solana)",
@@ -120,7 +110,7 @@
    "url": "https://dexscreener.com/solana/fvys3bbnyxqkymxekxfgsq4mz2unfpculwrw1aehfjk6",
    "chain": "solana",
    "addr": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC",
-   "valeur": 0.69623944742901
+   "valeur": 0.684113584036838
   },
   "solana:8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
    "nom": "WOJAK27 (solana)",
@@ -130,7 +120,7 @@
    "url": "https://dexscreener.com/solana/gsg7ytw4rew4fwp9awkwij4ad6jiglbfiu1hups9q7vy",
    "chain": "solana",
    "addr": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
-   "valeur": 9.68996062992126
+   "valeur": 0.06274606299212598
   },
   "solana:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
    "nom": "warcoin (solana)",
@@ -140,9 +130,39 @@
    "url": "https://dexscreener.com/solana/d5jqjkl3zn4xkrrbnm2qlnshevfdmw9yxm8ofn9lproc",
    "chain": "solana",
    "addr": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+   "valeur": 0.01850363070539419
+  },
+  "solana:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
+   "nom": "QUANT (solana)",
+   "mise": 10,
+   "prix0": 0.0005184,
+   "t0": 1798541477.2621446,
+   "url": "https://dexscreener.com/solana/9pti5ms4o44a6mgmhpxttw8pmijtwbya5yumul3kehh3",
+   "chain": "solana",
+   "addr": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+   "valeur": 9.888117283950617
+  },
+  "solana:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": {
+   "nom": "FIDEL (solana)",
+   "mise": 10,
+   "prix0": 0.0002385,
+   "t0": 1798541477.745122,
+   "url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
+   "chain": "solana",
+   "addr": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+   "valeur": 10.0
+  },
+  "solana:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
+   "nom": "SI (solana)",
+   "mise": 10,
+   "prix0": 0.0003498,
+   "t0": 1798541478.8308237,
+   "url": "https://dexscreener.com/solana/hewdtta4yrhnndk3xcqarp8yw663phmyna821ftttpuv",
+   "chain": "solana",
+   "addr": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
    "valeur": 10.0
   }
  },
- "fermees": 72,
+ "fermees": 73,
  "debut": "07/12/2026"
 }

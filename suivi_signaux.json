@@ -1,82 +1,4 @@
 {
- "solana:FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": {
-  "nom": "CONK (solana)",
-  "chain": "solana",
-  "addr": "FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/6qonprm1keuur6ftz8ptve1n7rzfzfuidn5br1tiu7rr",
-  "t0": 1798394492.6660445,
-  "prix0": 9.215e-05,
-  "liq0": 20873.06,
-  "faits": [
-   24
-  ]
- },
- "ethereum:0x99B2dFb4a7F50158FdCCDC7B6A2b14C90dEC3baa": {
-  "nom": "FLOORY (ethereum)",
-  "chain": "ethereum",
-  "addr": "0x99B2dFb4a7F50158FdCCDC7B6A2b14C90dEC3baa",
-  "note": 5,
-  "url": "https://dexscreener.com/ethereum/0x63ff20340a4a0bd8518da65acc686356a9b13cdc1fa06695c89aa1e026b6c173",
-  "t0": 1798394493.123849,
-  "prix0": 4.282e-05,
-  "liq0": 27962.03,
-  "faits": [
-   24
-  ]
- },
- "solana:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
-  "nom": "PERC (solana)",
-  "chain": "solana",
-  "addr": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/53crovxnrgucw9jpnmphnrrehr5ecsdujshm7u7m7fzv",
-  "t0": 1798394493.43682,
-  "prix0": 0.0001524,
-  "liq0": 35674.74,
-  "faits": [
-   24
-  ]
- },
- "solana:CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump": {
-  "nom": "Inufinite (solana)",
-  "chain": "solana",
-  "addr": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
-  "note": 5,
-  "url": "https://dexscreener.com/solana/gatsjktjumsnvk9naj2autz9xtnyk8gfjw894ht5bd3f",
-  "t0": 1798394494.174203,
-  "prix0": 0.0001516,
-  "liq0": 25789.01,
-  "faits": [
-   24
-  ]
- },
- "solana:DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": {
-  "nom": "clark (solana)",
-  "chain": "solana",
-  "addr": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/8ojhidsbc8dfdf4wrzpdkj3krv7fhzbxachoathhxrju",
-  "t0": 1798394494.6030335,
-  "prix0": 0.0001442,
-  "liq0": 24934.11,
-  "faits": [
-   24
-  ]
- },
- "solana:2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump": {
-  "nom": "HP (solana)",
-  "chain": "solana",
-  "addr": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump",
-  "note": 6,
-  "url": "https://dexscreener.com/solana/e9ttvcvduktgtn8by7erprfm8exkmrxa35xapzuz2k1e",
-  "t0": 1798394495.6629703,
-  "prix0": 6.794e-05,
-  "liq0": 26760.22,
-  "faits": [
-   24
-  ]
- },
  "solana:F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
   "nom": "RUSHPAD (solana)",
   "chain": "solana",
@@ -437,7 +359,9 @@
   "t0": 1798568829.475467,
   "prix0": 8.832e-05,
   "liq0": 22491.2,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump": {
   "nom": "Opium (solana)",
@@ -448,7 +372,9 @@
   "t0": 1798568830.173418,
   "prix0": 5.845e-05,
   "liq0": 23264.01,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": {
   "nom": "2028 (solana)",
@@ -459,7 +385,9 @@
   "t0": 1798568830.6242614,
   "prix0": 0.0007393,
   "liq0": 60546.14,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond": {
   "nom": "BOPZOP (solana)",
@@ -470,7 +398,9 @@
   "t0": 1798568830.919365,
   "prix0": 3.716e-05,
   "liq0": 20633.69,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": {
   "nom": "WOFL (solana)",
@@ -481,7 +411,9 @@
   "t0": 1798568831.3800495,
   "prix0": 0.0001728,
   "liq0": 27598.5,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
   "nom": "Claudinator (solana)",

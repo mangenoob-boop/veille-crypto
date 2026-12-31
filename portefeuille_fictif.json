@@ -1,17 +1,7 @@
 {
- "cash": 134744.53640271703,
+ "cash": 134717.48871343484,
  "depart": 100,
  "ouvertes": {
-  "solana:F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
-   "nom": "RUSHPAD (solana)",
-   "mise": 10,
-   "prix0": 0.0004068,
-   "t0": 1798409487.1329308,
-   "url": "https://dexscreener.com/solana/6gzcyrrj6ftabxohapencmysts9ubq8r16yfe1t3zleb",
-   "chain": "solana",
-   "addr": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
-   "valeur": 2.949852507374631
-  },
   "solana:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
    "nom": "CLAVICULAR (solana)",
    "mise": 10,
@@ -20,7 +10,7 @@
    "url": "https://dexscreener.com/solana/gvrv7blrtsn57sldk2h223dpkpz3r4becspwg4vnyum",
    "chain": "solana",
    "addr": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
-   "valeur": 0.01785632051577251
+   "valeur": 0.01748791158185586
   },
   "solana:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": {
    "nom": "BONNIE (solana)",
@@ -40,7 +30,7 @@
    "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
    "chain": "solana",
    "addr": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-   "valeur": 31.716581446311174
+   "valeur": 31.197954711468224
   },
   "solana:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
    "nom": "PCT (solana)",
@@ -50,7 +40,7 @@
    "url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
    "chain": "solana",
    "addr": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-   "valeur": 11.688490696071675
+   "valeur": 13.121984838042728
   },
   "solana:J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": {
    "nom": "ASC (solana)",
@@ -60,7 +50,7 @@
    "url": "https://dexscreener.com/solana/fvys3bbnyxqkymxekxfgsq4mz2unfpculwrw1aehfjk6",
    "chain": "solana",
    "addr": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC",
-   "valeur": 0.6574827321565617
+   "valeur": 0.6724481964696853
   },
   "solana:8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": {
    "nom": "WOJAK27 (solana)",
@@ -70,7 +60,7 @@
    "url": "https://dexscreener.com/solana/gsg7ytw4rew4fwp9awkwij4ad6jiglbfiu1hups9q7vy",
    "chain": "solana",
    "addr": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
-   "valeur": 0.06161417322834646
+   "valeur": 0.06107283464566929
   },
   "solana:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
    "nom": "warcoin (solana)",
@@ -80,7 +70,7 @@
    "url": "https://dexscreener.com/solana/d5jqjkl3zn4xkrrbnm2qlnshevfdmw9yxm8ofn9lproc",
    "chain": "solana",
    "addr": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
-   "valeur": 0.016921680497925314
+   "valeur": 0.016740145228215767
   },
   "solana:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
    "nom": "QUANT (solana)",
@@ -90,7 +80,7 @@
    "url": "https://dexscreener.com/solana/9pti5ms4o44a6mgmhpxttw8pmijtwbya5yumul3kehh3",
    "chain": "solana",
    "addr": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
-   "valeur": 5.264274691358025
+   "valeur": 4.124228395061728
   },
   "solana:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": {
    "nom": "FIDEL (solana)",
@@ -100,7 +90,7 @@
    "url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
    "chain": "solana",
    "addr": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-   "valeur": 2.7555555555555555
+   "valeur": 1.7115303983228511
   },
   "solana:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
    "nom": "SI (solana)",
@@ -120,7 +110,7 @@
    "url": "https://dexscreener.com/solana/8henqqoagxj3g9wgx1dgpb5x6yxpdyfzjk3nfzq2giym",
    "chain": "solana",
    "addr": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-   "valeur": 0.31920152091254755
+   "valeur": 0.02070342205323194
   },
   "solana:7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": {
    "nom": "QZEC (solana)",
@@ -130,7 +120,7 @@
    "url": "https://dexscreener.com/solana/7hgxjx98f8jftsdxdepxwgjbshbyvwymrmejhcvaxmot",
    "chain": "solana",
    "addr": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-   "valeur": 0.018464792988818375
+   "valeur": 0.01941170544978342
   },
   "solana:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": {
    "nom": "Max (solana)",
@@ -140,7 +130,7 @@
    "url": "https://dexscreener.com/solana/arfbfr7yg9xmezwryjzrnsdhbwcrczlfixxx5vhi2cpm",
    "chain": "solana",
    "addr": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-   "valeur": 0.012506738544474393
+   "valeur": 0.012578616352201257
   },
   "solana:GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": {
    "nom": "2027 (solana)",
@@ -150,7 +140,7 @@
    "url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
    "chain": "solana",
    "addr": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-   "valeur": 0.0462435584486032
+   "valeur": 0.043612693246541906
   },
   "solana:8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
    "nom": "GLORP (solana)",
@@ -160,7 +150,7 @@
    "url": "https://dexscreener.com/solana/8d6wjcodsrudc5xvb1kuue7bmxkh94vrufkgowxom4s4",
    "chain": "solana",
    "addr": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
-   "valeur": 15.961538461538463
+   "valeur": 22.200854700854702
   },
   "solana:CcLFjetseamu6YNRBgSwPAjeZuvnDXXwfbiURXVepump": {
    "nom": "P27 (solana)",
@@ -170,9 +160,39 @@
    "url": "https://dexscreener.com/solana/effnw94zb2rgrb9uhjnzdbgtfio8nc5bl746vivccqs4",
    "chain": "solana",
    "addr": "CcLFjetseamu6YNRBgSwPAjeZuvnDXXwfbiURXVepump",
-   "valeur": 0.7904096538583677
+   "valeur": 0.9714194982534137
+  },
+  "solana:EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
+   "nom": "POPEMAX (solana)",
+   "mise": 10,
+   "prix0": 0.0004478,
+   "t0": 1798677321.3873785,
+   "url": "https://dexscreener.com/solana/7gibshgnmahyutebahzpjp22sjc7y7bjaucxe3vvejqv",
+   "chain": "solana",
+   "addr": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
+   "valeur": 10.042429656096472
+  },
+  "solana:8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump": {
+   "nom": "Max (solana)",
+   "mise": 10,
+   "prix0": 0.0001856,
+   "t0": 1798677322.4056869,
+   "url": "https://dexscreener.com/solana/g9qdxzdgenzbyqq6fxbrund5nfxwajcimcna3dexhusv",
+   "chain": "solana",
+   "addr": "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump",
+   "valeur": 10.0
+  },
+  "solana:FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump": {
+   "nom": "WIFYEAR (solana)",
+   "mise": 10,
+   "prix0": 0.0002049,
+   "t0": 1798677323.0281367,
+   "url": "https://dexscreener.com/solana/ctcqqdvbn6jbio3yeftv1zlyi3v1d4hum2wd72npps2g",
+   "chain": "solana",
+   "addr": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
+   "valeur": 10.0
   }
  },
- "fermees": 78,
+ "fermees": 79,
  "debut": "07/12/2026"
 }

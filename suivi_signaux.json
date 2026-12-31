@@ -1,43 +1,4 @@
 {
- "bsc:0xCa520000000000000000002369A2fb014f367777": {
-  "nom": "CAS20 (bsc)",
-  "chain": "bsc",
-  "addr": "0xCa520000000000000000002369A2fb014f367777",
-  "note": 5,
-  "url": "https://dexscreener.com/bsc/0x9ea33b5feacb0cc4b51e0f2ef04a827032453ead4adfe374236486b9e77ce6f3",
-  "t0": 1798451086.4521058,
-  "prix0": 0.0003728,
-  "liq0": 34899.48,
-  "faits": [
-   24
-  ]
- },
- "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
-  "nom": "2027 (solana)",
-  "chain": "solana",
-  "addr": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-  "note": 9,
-  "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
-  "t0": 1798451087.4114695,
-  "prix0": 0.0002738,
-  "liq0": 36965.9,
-  "faits": [
-   24
-  ]
- },
- "solana:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
-  "nom": "PCT (solana)",
-  "chain": "solana",
-  "addr": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
-  "t0": 1798451087.8531413,
-  "prix0": 0.0001451,
-  "liq0": 27871.09,
-  "faits": [
-   24
-  ]
- },
  "solana:36HBSRQjXLGuoc413AMn4oSYxT6cbyLV3M2X1vwxpump": {
   "nom": "SI (solana)",
   "chain": "solana",
@@ -437,7 +398,9 @@
   "t0": 1798632497.5675993,
   "prix0": 0.3149,
   "liq0": 1156341.24,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "base:0x6cd905df2ed214b22e0d48ff17cd4200c1c6d8a3": {
   "nom": "TRUST (base)",
@@ -448,7 +411,9 @@
   "t0": 1798632498.0838408,
   "prix0": 0.06983,
   "liq0": 128798.39,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": {
   "nom": "MM (solana)",
@@ -525,6 +490,61 @@
   "t0": 1798701704.4711592,
   "prix0": 0.0001514,
   "liq0": 24436.89,
+  "faits": []
+ },
+ "solana:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
+  "nom": "$LEANBOY (solana)",
+  "chain": "solana",
+  "addr": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/bsxm5nedzdfv3cdpv9ak59fzx2c1sskf87r4gkx5c1ja",
+  "t0": 1798731225.9747586,
+  "prix0": 0.000146,
+  "liq0": 25970.95,
+  "faits": []
+ },
+ "bsc:0x06e6C4E7b127608462955A4a5e233543f2317777": {
+  "nom": "2027 (bsc)",
+  "chain": "bsc",
+  "addr": "0x06e6C4E7b127608462955A4a5e233543f2317777",
+  "note": 9,
+  "url": "https://dexscreener.com/bsc/0x74ef309791acfdc08cc1f9fd95c376e921d08640",
+  "t0": 1798731227.2318513,
+  "prix0": 0.0001758,
+  "liq0": 85792.95,
+  "faits": []
+ },
+ "solana:VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK": {
+  "nom": "VOXOL (solana)",
+  "chain": "solana",
+  "addr": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
+  "note": 9,
+  "url": "https://dexscreener.com/solana/exzlzbac8j2etxttungwkzx6jnzosoufuwodpjlkl8mb",
+  "t0": 1798731228.0819407,
+  "prix0": 6.7e-05,
+  "liq0": 27950.01,
+  "faits": []
+ },
+ "solana:HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
+  "nom": "LUNARIANS (solana)",
+  "chain": "solana",
+  "addr": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/ehz7z9shhuvt1ugektsbws5nxo4rrzxnivdqt4tnxtyf",
+  "t0": 1798731228.7969918,
+  "prix0": 6.086e-05,
+  "liq0": 21537.59,
+  "faits": []
+ },
+ "solana:BUTHRHwNS4WXzqnXidiZRgwAzPzj4BjRDXJfuij81Tp8": {
+  "nom": "P27 (solana)",
+  "chain": "solana",
+  "addr": "BUTHRHwNS4WXzqnXidiZRgwAzPzj4BjRDXJfuij81Tp8",
+  "note": 3,
+  "url": "https://dexscreener.com/solana/brd8qwfaqjqmlgnm4tggvrkucqvfgd66dmcepviw7lcf",
+  "t0": 1798731229.5103583,
+  "prix0": 6.166e-05,
+  "liq0": 90865.35,
   "faits": []
  }
 }

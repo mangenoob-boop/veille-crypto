@@ -1,56 +1,4 @@
 {
- "solana:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": {
-  "nom": "RUSHMINE (solana)",
-  "chain": "solana",
-  "addr": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/9wcqwrnyzyvzde1ngymsycndxle8hystpre7dlfs5cjv",
-  "t0": 1798423679.275969,
-  "prix0": 0.0002694,
-  "liq0": 33689.61,
-  "faits": [
-   24
-  ]
- },
- "solana:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
-  "nom": "CLAVICULAR (solana)",
-  "chain": "solana",
-  "addr": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/gvrv7blrtsn57sldk2h223dpkpz3r4becspwg4vnyum",
-  "t0": 1798423679.8867,
-  "prix0": 0.0008686,
-  "liq0": 61757.19,
-  "faits": [
-   24
-  ]
- },
- "solana:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": {
-  "nom": "BONNIE (solana)",
-  "chain": "solana",
-  "addr": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/hlx3vjxy2qk9r172qdkhgoldr1n1tdfduo4yarypdsmm",
-  "t0": 1798423680.4056816,
-  "prix0": 0.0001816,
-  "liq0": 27523.29,
-  "faits": [
-   24
-  ]
- },
- "solana:CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP": {
-  "nom": "reCash (solana)",
-  "chain": "solana",
-  "addr": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/euvrtxjedggmmopyf28ftqsvkhymdmyqjpe12w9a2yw1",
-  "t0": 1798423681.0557315,
-  "prix0": 2.28,
-  "liq0": 20889.41,
-  "faits": [
-   24
-  ]
- },
  "bsc:0xCa520000000000000000002369A2fb014f367777": {
   "nom": "CAS20 (bsc)",
   "chain": "bsc",
@@ -450,7 +398,9 @@
   "t0": 1798604858.0565524,
   "prix0": 0.0001892,
   "liq0": 26962.82,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
   "nom": "GLORP (solana)",
@@ -461,7 +411,9 @@
   "t0": 1798604858.3990688,
   "prix0": 9.36e-05,
   "liq0": 25431.39,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
   "nom": "QUINNIE (solana)",
@@ -472,7 +424,9 @@
   "t0": 1798604859.1709733,
   "prix0": 0.0001449,
   "liq0": 24747.48,
-  "faits": []
+  "faits": [
+   24
+  ]
  },
  "solana:CcLFjetseamu6YNRBgSwPAjeZuvnDXXwfbiURXVepump": {
   "nom": "P27 (solana)",
@@ -549,6 +503,28 @@
   "t0": 1798677323.027996,
   "prix0": 0.0002049,
   "liq0": 29593.97,
+  "faits": []
+ },
+ "solana:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": {
+  "nom": "faucet (solana)",
+  "chain": "solana",
+  "addr": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+  "note": 6,
+  "url": "https://dexscreener.com/solana/dlq3s9mt8lwdmbrphaan8ke9sdfxj1t5tqc6yfw9opg2",
+  "t0": 1798701703.4111352,
+  "prix0": 0.0002565,
+  "liq0": 34419.98,
+  "faits": []
+ },
+ "solana:8AU2uxxuEWe2mHYmkR6P6Pj6VaBNFRF8Atxi8FYcpump": {
+  "nom": "MNN (solana)",
+  "chain": "solana",
+  "addr": "8AU2uxxuEWe2mHYmkR6P6Pj6VaBNFRF8Atxi8FYcpump",
+  "note": 5,
+  "url": "https://dexscreener.com/solana/7c5gia6rkgvugbpe2xlr4kwrn1aexupgrikrtctun6pt",
+  "t0": 1798701704.4711592,
+  "prix0": 0.0001514,
+  "liq0": 24436.89,
   "faits": []
  }
 }

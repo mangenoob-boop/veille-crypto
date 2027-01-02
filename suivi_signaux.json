@@ -1,69 +1,4 @@
 {
- "solana:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
-  "nom": "Claudinator (solana)",
-  "chain": "solana",
-  "addr": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/8henqqoagxj3g9wgx1dgpb5x6yxpdyfzjk3nfzq2giym",
-  "t0": 1798588298.3869836,
-  "prix0": 0.001052,
-  "liq0": 67746.12,
-  "faits": [
-   24
-  ]
- },
- "solana:7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": {
-  "nom": "QZEC (solana)",
-  "chain": "solana",
-  "addr": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/7hgxjx98f8jftsdxdepxwgjbshbyvwymrmejhcvaxmot",
-  "t0": 1798588299.985981,
-  "prix0": 0.0009927,
-  "liq0": 66211.06,
-  "faits": [
-   24
-  ]
- },
- "solana:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": {
-  "nom": "Max (solana)",
-  "chain": "solana",
-  "addr": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-  "note": 9,
-  "url": "https://dexscreener.com/solana/arfbfr7yg9xmezwryjzrnsdhbwcrczlfixxx5vhi2cpm",
-  "t0": 1798588300.4366267,
-  "prix0": 0.001113,
-  "liq0": 70362.16,
-  "faits": [
-   24
-  ]
- },
- "solana:GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": {
-  "nom": "2027 (solana)",
-  "chain": "solana",
-  "addr": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-  "note": 8,
-  "url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
-  "t0": 1798588300.8598394,
-  "prix0": 0.0003687,
-  "liq0": 40106.56,
-  "faits": [
-   24
-  ]
- },
- "solana:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": {
-  "nom": "MEME2027 (solana)",
-  "chain": "solana",
-  "addr": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
-  "note": 7,
-  "url": "https://dexscreener.com/solana/3xtpdub3b8bicjwpbqaybw9y2iuqrombjltosy4hweeh",
-  "t0": 1798588301.331392,
-  "prix0": 0.0001272,
-  "liq0": 31328.08,
-  "faits": [
-   24
-  ]
- },
  "solana:54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump": {
   "nom": "MAX (solana)",
   "chain": "solana",
@@ -373,6 +308,17 @@
   "t0": 1798844083.4305048,
   "prix0": 0.0002168,
   "liq0": 53098.2,
+  "faits": []
+ },
+ "solana:Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump": {
+  "nom": "WI (solana)",
+  "chain": "solana",
+  "addr": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
+  "note": 7,
+  "url": "https://dexscreener.com/solana/g7pfetaurcjjqbtbycpexwaelpqdehn3j1xovjiifgiv",
+  "t0": 1798858883.6384284,
+  "prix0": 0.0001088,
+  "liq0": 20757.78,
   "faits": []
  }
 }
